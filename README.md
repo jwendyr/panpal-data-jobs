@@ -60,7 +60,7 @@ examples/<job>/         validated sample outputs (batch-001.sample…) for each 
 
 ## CI
 
-`.github/workflows/validate.yml` runs `node scripts/ci-check.mjs` on every pull request that touches `data/jobs/**/output/` or `examples/`. It fails on validator errors, on unknown or renamed files, and when a recipe of the input batch is missing. If the workflow file is not under `.github/workflows/` yet, it is waiting in `ci-pending/validate.yml` for a maintainer token with the `workflow` scope; maintainers then run `node scripts/ci-check.mjs origin/main` locally on each PR.
+`.github/workflows/validate.yml` runs `node scripts/ci-check.mjs` on every pull request that touches `data/jobs/**/output/` or `examples/`. It fails on validator errors, on unknown or renamed files, and when a recipe of the input batch is missing.
 
 ## Data and licensing
 

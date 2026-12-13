@@ -326,6 +326,115 @@
      ]
     }
    ]
+  },
+  {
+   "recipe_id": 24441,
+   "tools": [
+    {
+     "slug": "oven",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      0,
+      7
+     ]
+    },
+    {
+     "slug": "baking-dish",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      0,
+      6,
+      7
+     ],
+     "notes": "9x13-inch casserole dish"
+    },
+    {
+     "slug": "stockpot",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "notes": "implied by cooking the spaghetti"
+    },
+    {
+     "slug": "colander",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      1
+     ]
+    },
+    {
+     "slug": "skillet",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "notes": "source says a 5-quart pot or a large, very deep skillet"
+    },
+    {
+     "slug": "dinner-plate",
+     "role": "serve",
+     "required": true,
+     "steps": [
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "recipe_id": 24443,
+   "tools": [
+    {
+     "slug": "oven",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      0
+     ]
+    },
+    {
+     "slug": "sheet-pan",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      0,
+      2
+     ],
+     "notes": "two rimmed baking sheets"
+    },
+    {
+     "slug": "mixing-bowl",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      1
+     ]
+    },
+    {
+     "slug": "whisk",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      1
+     ]
+    },
+    {
+     "slug": "dessert-plate",
+     "role": "serve",
+     "required": true,
+     "steps": [
+      2
+     ]
+    }
+   ]
   }
  ]
 }

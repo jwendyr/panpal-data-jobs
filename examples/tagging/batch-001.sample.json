@@ -17,7 +17,8 @@
      "no-pork",
      "no-beef",
      "no-seafood",
-     "halal"
+     "halal",
+     "dairy-free"
     ],
     "allergens": [
      "dairy",
@@ -56,6 +57,9 @@
       "no restricted ingredient"
      ],
      "halal": [
+      "no restricted ingredient"
+     ],
+     "dairy-free": [
       "no restricted ingredient"
      ]
     },
@@ -135,7 +139,7 @@
     },
     "allergens": {
      "wheat": [
-      "Crusty bread"
+      "quinoa flakes"
      ]
     }
    },

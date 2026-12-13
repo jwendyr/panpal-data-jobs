@@ -1,0 +1,26 @@
+name: Validate data-job submissions
+
+on:
+  pull_request:
+    paths:
+      - "data/jobs/**/output/**"
+      - "examples/**"
+      - "scripts/**"
+      - "schemas/**"
+      - "data/reference/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate submitted batches
+        run: node scripts/ci-check.mjs "origin/${{ github.base_ref }}" HEAD

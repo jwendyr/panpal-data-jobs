@@ -1,0 +1,158 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "tools output",
+ "type": "object",
+ "required": [
+  "job",
+  "batch",
+  "recipes"
+ ],
+ "properties": {
+  "job": {
+   "const": "tools"
+  },
+  "batch": {
+   "type": "string",
+   "pattern": "^batch-[0-9]{3}$"
+  },
+  "recipes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "recipe_id",
+     "tools"
+    ],
+    "properties": {
+     "recipe_id": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "tools": {
+      "type": "array",
+      "maxItems": 30,
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "slug",
+        "role",
+        "required",
+        "steps"
+       ],
+       "properties": {
+        "slug": {
+         "type": "string",
+         "enum": [
+          "skillet",
+          "chefs-knife",
+          "dutch-oven",
+          "wok",
+          "saucepan",
+          "stockpot",
+          "sheet-pan",
+          "cutting-board",
+          "thermometer",
+          "kitchen-scale",
+          "kitchen-shears",
+          "vegetable-peeler",
+          "tongs",
+          "fish-spatula",
+          "zester",
+          "can-opener",
+          "knife-sharpener",
+          "blender",
+          "food-processor",
+          "stand-mixer",
+          "rice-cooker",
+          "pressure-cooker",
+          "meat-grinder",
+          "vacuum-sealer",
+          "gooseneck-kettle",
+          "espresso-machine",
+          "coffee-grinder",
+          "pour-over-dripper",
+          "yixing-teapot",
+          "mixing-bowl",
+          "whisk",
+          "measuring-cups",
+          "measuring-spoons",
+          "wooden-spoon",
+          "silicone-spatula",
+          "baking-dish",
+          "box-grater",
+          "colander",
+          "rolling-pin",
+          "ladle",
+          "slotted-spoon",
+          "potato-masher",
+          "loaf-pan",
+          "muffin-tin",
+          "cooling-rack",
+          "oven",
+          "paring-knife",
+          "bread-knife",
+          "fine-mesh-strainer",
+          "pastry-brush",
+          "citrus-juicer",
+          "microwave",
+          "air-fryer",
+          "slow-cooker",
+          "pie-dish",
+          "mortar-pestle",
+          "salad-spinner",
+          "generic-tool",
+          "dinner-plate",
+          "dessert-plate",
+          "pasta-bowl",
+          "soup-bowl",
+          "ramen-bowl",
+          "rice-bowl",
+          "serving-bowl",
+          "platter",
+          "cake-stand",
+          "pie-server",
+          "gravy-boat",
+          "ramekin",
+          "serving-skillet",
+          "serving-board",
+          "salad-servers",
+          "mug",
+          "wine-glass",
+          "tumbler"
+         ]
+        },
+        "role": {
+         "type": "string",
+         "enum": [
+          "prep",
+          "serve"
+         ]
+        },
+        "required": {
+         "type": "boolean"
+        },
+        "steps": {
+         "type": "array",
+         "minItems": 1,
+         "uniqueItems": true,
+         "items": {
+          "type": "integer",
+          "minimum": 0
+         }
+        },
+        "notes": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "notes": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1112 @@
+{
+ "normalize": "lowercase; remove (...) groups; collapse whitespace",
+ "matchOrder": "first match wins",
+ "rules": [
+  {
+   "slug": "garlic-powder",
+   "pattern": "garlic (powder|salt|granule)|granulated garlic",
+   "flags": "i"
+  },
+  {
+   "slug": "red-onion",
+   "pattern": "red onion|purple onion",
+   "flags": "i"
+  },
+  {
+   "slug": "onion-powder",
+   "pattern": "onion (powder|salt|flake)|dried onion|minced onion",
+   "flags": "i"
+  },
+  {
+   "slug": "chili-powder",
+   "pattern": "(chil[ie]|chile|chilli|chipotle|ancho) powder|ground chil",
+   "flags": "i"
+  },
+  {
+   "slug": "red-pepper-flakes",
+   "pattern": "(red pepper|chil[ie]|chile|pepper|chilli) flake|crushed red pepper",
+   "flags": "i"
+  },
+  {
+   "slug": "cayenne",
+   "pattern": "cayenne",
+   "flags": "i"
+  },
+  {
+   "slug": "paprika",
+   "pattern": "paprika",
+   "flags": "i"
+  },
+  {
+   "slug": "cumin",
+   "pattern": "cumin",
+   "flags": "i"
+  },
+  {
+   "slug": "cinnamon",
+   "pattern": "cinnamon",
+   "flags": "i"
+  },
+  {
+   "slug": "nutmeg",
+   "pattern": "nutmeg",
+   "flags": "i"
+  },
+  {
+   "slug": "allspice",
+   "pattern": "all-?spice",
+   "flags": "i"
+  },
+  {
+   "slug": "cardamom",
+   "pattern": "cardamom",
+   "flags": "i"
+  },
+  {
+   "slug": "garlic",
+   "pattern": "garlic|arlic",
+   "flags": "i"
+  },
+  {
+   "slug": "clove",
+   "pattern": "\\bcloves?\\b",
+   "flags": "i"
+  },
+  {
+   "slug": "turmeric",
+   "pattern": "turmeric",
+   "flags": "i"
+  },
+  {
+   "slug": "coriander",
+   "pattern": "coriander seed|ground coriander|^coriander$|coriander powder",
+   "flags": "i"
+  },
+  {
+   "slug": "curry-powder",
+   "pattern": "curry powder|garam masala|masala|tandoori",
+   "flags": "i"
+  },
+  {
+   "slug": "italian-seasoning",
+   "pattern": "italian seasoning|herbes de provence|poultry seasoning|herb blend|mixed herb|dried herbs|herbs",
+   "flags": "i"
+  },
+  {
+   "slug": "spice-blend",
+   "pattern": "seasoning|spice mix|spice blend|old bay|cajun|creole|\\brub\\b|za.?atar|everything bagel|pumpkin pie spice|apple pie spice|five.spice|chinese five|taco|pumpkin spice",
+   "flags": "i"
+  },
+  {
+   "slug": "star-anise",
+   "pattern": "star anise",
+   "flags": "i"
+  },
+  {
+   "slug": "fennel-seed",
+   "pattern": "fennel seed",
+   "flags": "i"
+  },
+  {
+   "slug": "mustard-seed",
+   "pattern": "mustard seed|dry mustard|mustard powder|ground mustard",
+   "flags": "i"
+  },
+  {
+   "slug": "saffron",
+   "pattern": "saffron",
+   "flags": "i"
+  },
+  {
+   "slug": "sesame-oil",
+   "pattern": "sesame oil",
+   "flags": "i"
+  },
+  {
+   "slug": "sesame-seeds",
+   "pattern": "sesame",
+   "flags": "i"
+  },
+  {
+   "slug": "poppy-seeds",
+   "pattern": "poppy",
+   "flags": "i"
+  },
+  {
+   "slug": "chia-seeds",
+   "pattern": "chia|hemp",
+   "flags": "i"
+  },
+  {
+   "slug": "flaxseed",
+   "pattern": "flax",
+   "flags": "i"
+  },
+  {
+   "slug": "sunflower-seeds",
+   "pattern": "sunflower seed",
+   "flags": "i"
+  },
+  {
+   "slug": "pumpkin-seeds",
+   "pattern": "pumpkin seed|pepitas",
+   "flags": "i"
+  },
+  {
+   "slug": "vanilla-extract",
+   "pattern": "vanilla (extract|bean|paste|essence)|^vanilla$|pure vanilla|vanilla$",
+   "flags": "i"
+  },
+  {
+   "slug": "extract",
+   "pattern": "extract|flavoring|flavouring|food coloring|food colouring",
+   "flags": "i"
+  },
+  {
+   "slug": "baking-powder",
+   "pattern": "baking powder|cream of tartar",
+   "flags": "i"
+  },
+  {
+   "slug": "baking-soda",
+   "pattern": "baking soda|bicarbonate|bicarb",
+   "flags": "i"
+  },
+  {
+   "slug": "yeast",
+   "pattern": "yeast",
+   "flags": "i"
+  },
+  {
+   "slug": "cornstarch",
+   "pattern": "corn ?starch|cornflour|potato starch|tapioca|arrowroot|starch",
+   "flags": "i"
+  },
+  {
+   "slug": "cocoa-powder",
+   "pattern": "cocoa|cacao powder",
+   "flags": "i"
+  },
+  {
+   "slug": "chocolate-chips",
+   "pattern": "chocolate chip|choc chip|chocolate chunk|chocolate morsel|candy melts|mini chip",
+   "flags": "i"
+  },
+  {
+   "slug": "chocolate",
+   "pattern": "chocolate|nutella|cacao",
+   "flags": "i"
+  },
+  {
+   "slug": "marshmallow",
+   "pattern": "marshmallow",
+   "flags": "i"
+  },
+  {
+   "slug": "sprinkles",
+   "pattern": "sprinkle",
+   "flags": "i"
+  },
+  {
+   "slug": "graham-cracker",
+   "pattern": "graham|cracker|cookie crumb|oreo|digestive",
+   "flags": "i"
+  },
+  {
+   "slug": "powdered-sugar",
+   "pattern": "powdered sugar|confectioner|icing sugar|sugar powder|caster sugar|castor sugar",
+   "flags": "i"
+  },
+  {
+   "slug": "brown-sugar",
+   "pattern": "brown sugar|coconut sugar|muscovado|turbinado|demerara|raw sugar|palm sugar|jaggery",
+   "flags": "i"
+  },
+  {
+   "slug": "sugar",
+   "pattern": "sugar|sweetener|splenda|stevia",
+   "flags": "i"
+  },
+  {
+   "slug": "honey",
+   "pattern": "honey",
+   "flags": "i"
+  },
+  {
+   "slug": "maple-syrup",
+   "pattern": "maple|syrup|agave|golden syrup|treacle",
+   "flags": "i"
+  },
+  {
+   "slug": "molasses",
+   "pattern": "molasses",
+   "flags": "i"
+  },
+  {
+   "slug": "sweet-potato",
+   "pattern": "sweet potato|yam",
+   "flags": "i"
+  },
+  {
+   "slug": "beef-broth",
+   "pattern": "beef (broth|stock|bouillon|base)",
+   "flags": "i"
+  },
+  {
+   "slug": "coconut-oil",
+   "pattern": "coconut oil",
+   "flags": "i"
+  },
+  {
+   "slug": "coconut-milk",
+   "pattern": "coconut (milk|cream)",
+   "flags": "i"
+  },
+  {
+   "slug": "coconut",
+   "pattern": "coconut",
+   "flags": "i"
+  },
+  {
+   "slug": "peanut-butter",
+   "pattern": "(peanut|almond|cashew|nut|sunflower seed) butter",
+   "flags": "i"
+  },
+  {
+   "slug": "tortilla",
+   "pattern": "tortilla|taco shell|\\bwrap\\b|\\bpita|naan|flatbread|chapati|\\broti\\b",
+   "flags": "i"
+  },
+  {
+   "slug": "almond-flour",
+   "pattern": "almond (flour|meal)",
+   "flags": "i"
+  },
+  {
+   "slug": "whole-wheat-flour",
+   "pattern": "whole.?wheat|wholemeal|rye flour|spelt|oat flour|chickpea flour|besan|buckwheat flour",
+   "flags": "i"
+  },
+  {
+   "slug": "all-purpose-flour",
+   "pattern": "flour|self.rising|semolina|masa|cake mix|baking mix|bisquick",
+   "flags": "i"
+  },
+  {
+   "slug": "cornmeal",
+   "pattern": "cornmeal|polenta|grits",
+   "flags": "i"
+  },
+  {
+   "slug": "oats",
+   "pattern": "\\boats?\\b|oatmeal|granola|muesli",
+   "flags": "i"
+  },
+  {
+   "slug": "breadcrumbs",
+   "pattern": "bread ?crumb|panko|stuffing",
+   "flags": "i"
+  },
+  {
+   "slug": "bread",
+   "pattern": "bread|\\bbuns?\\b|\\brolls?\\b|baguette|brioche|croissant|\\btoasts?\\b|crouton|bagel|loaf",
+   "flags": "i"
+  },
+  {
+   "slug": "pizza-dough",
+   "pattern": "pizza dough|\\bdough\\b|pizza crust",
+   "flags": "i"
+  },
+  {
+   "slug": "puff-pastry",
+   "pattern": "pastry|pie crust|pie shell|phyllo|filo|crust",
+   "flags": "i"
+  },
+  {
+   "slug": "dumpling-wrappers",
+   "pattern": "wrapper|wonton|gyoza|dumpling|spring roll|egg roll|rice paper",
+   "flags": "i"
+  },
+  {
+   "slug": "pasta",
+   "pattern": "pasta|spaghetti|penne|macaroni|fettuccine|linguine|rigatoni|orzo|lasagna|fusilli|farfalle|tagliatelle|rotini|ziti|gnocchi|couscous",
+   "flags": "i"
+  },
+  {
+   "slug": "brown-rice",
+   "pattern": "brown rice|wild rice|red rice|black rice",
+   "flags": "i"
+  },
+  {
+   "slug": "rice-vinegar",
+   "pattern": "rice (wine )?vinegar|rice vinegar|black vinegar|sushi vinegar",
+   "flags": "i"
+  },
+  {
+   "slug": "rice",
+   "pattern": "\\brice\\b|risotto|arborio|basmati|jasmine|sushi rice",
+   "flags": "i"
+  },
+  {
+   "slug": "quinoa",
+   "pattern": "quinoa|farro|bulgur|barley|millet|freekeh",
+   "flags": "i"
+  },
+  {
+   "slug": "sour-cream",
+   "pattern": "sour cream|creme fraiche|cr\u00e8me fra\u00eeche",
+   "flags": "i"
+  },
+  {
+   "slug": "cream-cheese",
+   "pattern": "cream cheese|neufchatel",
+   "flags": "i"
+  },
+  {
+   "slug": "yogurt",
+   "pattern": "yogh?urt|kefir|skyr|tzatziki|raita",
+   "flags": "i"
+  },
+  {
+   "slug": "ice-cream",
+   "pattern": "ice cream|gelato|sorbet",
+   "flags": "i"
+  },
+  {
+   "slug": "whipped-cream",
+   "pattern": "whip|cool whip",
+   "flags": "i"
+  },
+  {
+   "slug": "heavy-cream",
+   "pattern": "heavy|whipping|whipped|double cream|half.and.half|half half|cream\\b|creamer|coffee creamer",
+   "flags": "i"
+  },
+  {
+   "slug": "buttermilk",
+   "pattern": "buttermilk",
+   "flags": "i"
+  },
+  {
+   "slug": "condensed-milk",
+   "pattern": "condensed|evaporated|powdered milk|milk powder|dulce de leche",
+   "flags": "i"
+  },
+  {
+   "slug": "butter",
+   "pattern": "\\bbutter\\b|ghee|margarine",
+   "flags": "i"
+  },
+  {
+   "slug": "milk",
+   "pattern": "milk|oat drink|eggnog",
+   "flags": "i"
+  },
+  {
+   "slug": "parmesan",
+   "pattern": "parmesan|parmigiano|pecorino|romano|grana",
+   "flags": "i"
+  },
+  {
+   "slug": "cheddar",
+   "pattern": "cheddar|colby",
+   "flags": "i"
+  },
+  {
+   "slug": "mozzarella",
+   "pattern": "mozzarella|burrata|bocconcini",
+   "flags": "i"
+  },
+  {
+   "slug": "feta",
+   "pattern": "feta|halloumi|paneer|cotija|queso fresco",
+   "flags": "i"
+  },
+  {
+   "slug": "goat-cheese",
+   "pattern": "goat cheese|ch\u00e8vre|chevre",
+   "flags": "i"
+  },
+  {
+   "slug": "ricotta",
+   "pattern": "ricotta|cottage cheese|mascarpone|quark",
+   "flags": "i"
+  },
+  {
+   "slug": "blue-cheese",
+   "pattern": "blue cheese|gorgonzola|roquefort|stilton",
+   "flags": "i"
+  },
+  {
+   "slug": "swiss-cheese",
+   "pattern": "swiss|gruyere|gruy\u00e8re|provolone|fontina|gouda|emmental|jarlsberg|brie|camembert|havarti|muenster|asiago",
+   "flags": "i"
+  },
+  {
+   "slug": "shredded-cheese",
+   "pattern": "cheese|monterey|pepper jack|queso|cheez",
+   "flags": "i"
+  },
+  {
+   "slug": "egg-yolk",
+   "pattern": "egg yolk|yolk",
+   "flags": "i"
+  },
+  {
+   "slug": "egg-white",
+   "pattern": "egg white|whites\\b",
+   "flags": "i"
+  },
+  {
+   "slug": "noodles",
+   "pattern": "rice noodle|ramen|udon|soba|vermicelli|glass noodle|egg noodle|lo mein|noodle",
+   "flags": "i"
+  },
+  {
+   "slug": "egg",
+   "pattern": "\\beggs?\\b|egg substitute|flax egg",
+   "flags": "i"
+  },
+  {
+   "slug": "olive-oil",
+   "pattern": "olive oil|evoo|e\\.v\\.o\\.o",
+   "flags": "i"
+  },
+  {
+   "slug": "cooking-spray",
+   "pattern": "spray|\\bpam\\b",
+   "flags": "i"
+  },
+  {
+   "slug": "shortening",
+   "pattern": "shortening|lard|crisco|tallow",
+   "flags": "i"
+  },
+  {
+   "slug": "vegetable-oil",
+   "pattern": "\\boil\\b|canola|sunflower oil|peanut oil|avocado oil|grapeseed|safflower|frying|deep.fry",
+   "flags": "i"
+  },
+  {
+   "slug": "balsamic-vinegar",
+   "pattern": "balsamic",
+   "flags": "i"
+  },
+  {
+   "slug": "apple-cider-vinegar",
+   "pattern": "cider vinegar|apple cider vin",
+   "flags": "i"
+  },
+  {
+   "slug": "red-wine-vinegar",
+   "pattern": "red wine vinegar",
+   "flags": "i"
+  },
+  {
+   "slug": "white-vinegar",
+   "pattern": "vinegar",
+   "flags": "i"
+  },
+  {
+   "slug": "soy-sauce",
+   "pattern": "soy sauce|tamari|shoyu|coconut aminos|liquid aminos|soya|ponzu|mentsuyu|tsuyu",
+   "flags": "i"
+  },
+  {
+   "slug": "fish-sauce",
+   "pattern": "fish sauce",
+   "flags": "i"
+  },
+  {
+   "slug": "oyster-sauce",
+   "pattern": "oyster sauce|hoisin|teriyaki|stir.fry sauce|black bean sauce|bbq|barbecue|barbeque|steak sauce|a1|tonkatsu|worcester-?style",
+   "flags": "i"
+  },
+  {
+   "slug": "worcestershire",
+   "pattern": "worcestershire",
+   "flags": "i"
+  },
+  {
+   "slug": "hot-sauce",
+   "pattern": "sriracha|hot sauce|chili sauce|chilli sauce|buffalo|tabasco|sambal|harissa|chili paste|chili garlic|gochujang|chili crisp|chile paste|chile sauce|sweet thai|chipotle|adobo|gochugaru|togarashi|shichimi",
+   "flags": "i"
+  },
+  {
+   "slug": "ketchup",
+   "pattern": "ketchup|catsup",
+   "flags": "i"
+  },
+  {
+   "slug": "mayonnaise",
+   "pattern": "mayo|aioli|salad dressing|miracle whip",
+   "flags": "i"
+  },
+  {
+   "slug": "mustard",
+   "pattern": "mustard",
+   "flags": "i"
+  },
+  {
+   "slug": "dressing",
+   "pattern": "dressing|vinaigrette|ranch",
+   "flags": "i"
+  },
+  {
+   "slug": "tomato-paste",
+   "pattern": "tomato paste|tomato pur\u00e9e|tomato puree|concentrate",
+   "flags": "i"
+  },
+  {
+   "slug": "tomato-sauce",
+   "pattern": "tomato sauce|marinara|pasta sauce|pizza sauce|passata|enchilada|spaghetti sauce|crushed tomato|diced tomato|canned tomato|tomatoes, canned|can tomato|stewed tomato|ketchup|\\bsauce\\b",
+   "flags": "i"
+  },
+  {
+   "slug": "salsa",
+   "pattern": "salsa|pico|guacamole",
+   "flags": "i"
+  },
+  {
+   "slug": "pesto",
+   "pattern": "pesto|chimichurri",
+   "flags": "i"
+  },
+  {
+   "slug": "tahini",
+   "pattern": "tahini|hummus",
+   "flags": "i"
+  },
+  {
+   "slug": "miso",
+   "pattern": "miso|doenjang|fermented bean",
+   "flags": "i"
+  },
+  {
+   "slug": "curry-paste",
+   "pattern": "curry paste|red curry|green curry|thai curry|paste",
+   "flags": "i"
+  },
+  {
+   "slug": "rice-wine",
+   "pattern": "mirin|sake\\b|shaoxing|rice wine|cooking wine|sherry|marsala|vermouth|madeira",
+   "flags": "i"
+  },
+  {
+   "slug": "red-wine",
+   "pattern": "red wine|merlot|cabernet|\\bport\\b|pinot noir",
+   "flags": "i"
+  },
+  {
+   "slug": "white-wine",
+   "pattern": "white wine|chardonnay|sauvignon|pinot grigio|prosecco|champagne|wine",
+   "flags": "i"
+  },
+  {
+   "slug": "beer",
+   "pattern": "\\bbeer\\b|\\bale\\b|stout|lager|hard cider",
+   "flags": "i"
+  },
+  {
+   "slug": "liquor",
+   "pattern": "bourbon|whiskey|whisky|vodka|\\brum\\b|tequila|brandy|cognac|\\bgin\\b|liqueur|triple sec|amaretto|kahlua|schnapps|cointreau|grand marnier|spirit",
+   "flags": "i"
+  },
+  {
+   "slug": "coffee",
+   "pattern": "coffee|espresso",
+   "flags": "i"
+  },
+  {
+   "slug": "tea",
+   "pattern": "\\btea\\b|matcha",
+   "flags": "i"
+  },
+  {
+   "slug": "water",
+   "pattern": "\\bwater\\b|^ice$|ice cube|club soda|soda water|seltzer|sparkling",
+   "flags": "i"
+  },
+  {
+   "slug": "ice",
+   "pattern": "\\bice\\b",
+   "flags": "i"
+  },
+  {
+   "slug": "lemongrass",
+   "pattern": "lemongrass|lemon grass",
+   "flags": "i"
+  },
+  {
+   "slug": "lemon",
+   "pattern": "lemon|yuzu",
+   "flags": "i"
+  },
+  {
+   "slug": "lime",
+   "pattern": "lime",
+   "flags": "i"
+  },
+  {
+   "slug": "orange",
+   "pattern": "orange|clementine|tangerine|mandarin|grapefruit|citrus",
+   "flags": "i"
+  },
+  {
+   "slug": "pineapple",
+   "pattern": "pineapple",
+   "flags": "i"
+  },
+  {
+   "slug": "apple",
+   "pattern": "apple",
+   "flags": "i"
+  },
+  {
+   "slug": "banana",
+   "pattern": "banana|plantain",
+   "flags": "i"
+  },
+  {
+   "slug": "strawberry",
+   "pattern": "strawberr",
+   "flags": "i"
+  },
+  {
+   "slug": "blueberry",
+   "pattern": "blueberr",
+   "flags": "i"
+  },
+  {
+   "slug": "raspberry",
+   "pattern": "raspberr|blackberr|boysenberr",
+   "flags": "i"
+  },
+  {
+   "slug": "cranberry",
+   "pattern": "cranberr",
+   "flags": "i"
+  },
+  {
+   "slug": "cherry",
+   "pattern": "cherr(y|ies)(?! tomato)",
+   "flags": "i"
+  },
+  {
+   "slug": "peach",
+   "pattern": "peach|nectarine|apricot|plum",
+   "flags": "i"
+  },
+  {
+   "slug": "pear",
+   "pattern": "\\bpear",
+   "flags": "i"
+  },
+  {
+   "slug": "mango",
+   "pattern": "mango|papaya|passion ?fruit|kiwi|melon|watermelon|cantaloupe|\\bfigs?\\b|pomegranate|guava",
+   "flags": "i"
+  },
+  {
+   "slug": "dates",
+   "pattern": "\\bdates?\\b|\\bprunes?\\b",
+   "flags": "i"
+  },
+  {
+   "slug": "grapes",
+   "pattern": "grape(?! tomato)",
+   "flags": "i"
+  },
+  {
+   "slug": "mixed-fruit",
+   "pattern": "\\bfruits?\\b|berries",
+   "flags": "i"
+  },
+  {
+   "slug": "raisins",
+   "pattern": "raisin|currant|dried fruit|dried cranberr|sultana",
+   "flags": "i"
+  },
+  {
+   "slug": "avocado",
+   "pattern": "avocado",
+   "flags": "i"
+  },
+  {
+   "slug": "cherry-tomato",
+   "pattern": "cherry tomato|grape tomato|cherr.* tomat|tomatoe?s? on the vine",
+   "flags": "i"
+  },
+  {
+   "slug": "tomato",
+   "pattern": "tomato|tomatillo",
+   "flags": "i"
+  },
+  {
+   "slug": "cucumber",
+   "pattern": "cucumber",
+   "flags": "i"
+  },
+  {
+   "slug": "carrot",
+   "pattern": "carrot",
+   "flags": "i"
+  },
+  {
+   "slug": "celery",
+   "pattern": "celery",
+   "flags": "i"
+  },
+  {
+   "slug": "potato",
+   "pattern": "potato|tater|hash brown",
+   "flags": "i"
+  },
+  {
+   "slug": "chives",
+   "pattern": "chive",
+   "flags": "i"
+  },
+  {
+   "slug": "green-onion",
+   "pattern": "green onion|scallion|spring onion|reen onion|negi",
+   "flags": "i"
+  },
+  {
+   "slug": "shallot",
+   "pattern": "shallot|leek",
+   "flags": "i"
+  },
+  {
+   "slug": "onion",
+   "pattern": "onion",
+   "flags": "i"
+  },
+  {
+   "slug": "ginger",
+   "pattern": "ginger",
+   "flags": "i"
+  },
+  {
+   "slug": "jalapeno",
+   "pattern": "jalape|chil[ie]|chile|chilli|serrano|habanero|poblano|pepperoncini",
+   "flags": "i"
+  },
+  {
+   "slug": "bell-pepper",
+   "pattern": "bell pepper|capsicum|sweet pepper|red pepper|green pepper|yellow pepper|roasted red",
+   "flags": "i"
+  },
+  {
+   "slug": "mushroom",
+   "pattern": "mushroom|shiitake|portobello|cremini|porcini",
+   "flags": "i"
+  },
+  {
+   "slug": "spinach",
+   "pattern": "spinach|chard|collard|bok choy|pak choi|baby greens",
+   "flags": "i"
+  },
+  {
+   "slug": "kale",
+   "pattern": "kale",
+   "flags": "i"
+  },
+  {
+   "slug": "lettuce",
+   "pattern": "lettuce|romaine|salad|iceberg|endive|radicchio|mixed greens|greens",
+   "flags": "i"
+  },
+  {
+   "slug": "arugula",
+   "pattern": "arugula|rocket|watercress",
+   "flags": "i"
+  },
+  {
+   "slug": "cabbage",
+   "pattern": "cabbage|sauerkraut|kimchi|coleslaw|slaw|napa",
+   "flags": "i"
+  },
+  {
+   "slug": "broccoli",
+   "pattern": "broccoli|broccolini|romanesco",
+   "flags": "i"
+  },
+  {
+   "slug": "cauliflower",
+   "pattern": "cauliflower",
+   "flags": "i"
+  },
+  {
+   "slug": "zucchini",
+   "pattern": "zucchini|courgette|squash|cucumber",
+   "flags": "i"
+  },
+  {
+   "slug": "pumpkin",
+   "pattern": "pumpkin|butternut|acorn",
+   "flags": "i"
+  },
+  {
+   "slug": "eggplant",
+   "pattern": "eggplant|aubergine",
+   "flags": "i"
+  },
+  {
+   "slug": "asparagus",
+   "pattern": "asparagus",
+   "flags": "i"
+  },
+  {
+   "slug": "green-beans",
+   "pattern": "green bean|string bean|haricot|snap pea|snow pea|edamame|green peas|okra",
+   "flags": "i"
+  },
+  {
+   "slug": "peas",
+   "pattern": "\\bpeas?\\b|petite pea",
+   "flags": "i"
+  },
+  {
+   "slug": "corn",
+   "pattern": "\\bcorn\\b|sweetcorn|corn kernel|maize",
+   "flags": "i"
+  },
+  {
+   "slug": "bean-sprouts",
+   "pattern": "bean sprout|sprouts",
+   "flags": "i"
+  },
+  {
+   "slug": "brussels-sprouts",
+   "pattern": "brussels|sprout",
+   "flags": "i"
+  },
+  {
+   "slug": "beet",
+   "pattern": "\\bbeets?\\b|beetroot|radish|turnip|parsnip|rutabaga|kohlrabi",
+   "flags": "i"
+  },
+  {
+   "slug": "seaweed",
+   "pattern": "nori|seaweed|kombu|wakame",
+   "flags": "i"
+  },
+  {
+   "slug": "capers",
+   "pattern": "caper",
+   "flags": "i"
+  },
+  {
+   "slug": "pickles",
+   "pattern": "pickle|gherkin|cornichon|relish",
+   "flags": "i"
+  },
+  {
+   "slug": "artichoke",
+   "pattern": "artichoke",
+   "flags": "i"
+  },
+  {
+   "slug": "olives",
+   "pattern": "olive|caper|pickle|gherkin|cornichon|relish|artichoke|sun.dried|capers",
+   "flags": "i"
+  },
+  {
+   "slug": "black-beans",
+   "pattern": "black bean|kidney bean|pinto|refried",
+   "flags": "i"
+  },
+  {
+   "slug": "chickpeas",
+   "pattern": "chickpea|garbanzo",
+   "flags": "i"
+  },
+  {
+   "slug": "white-beans",
+   "pattern": "white bean|cannellini|navy bean|great northern|\\blima|butter bean|beans?\\b",
+   "flags": "i"
+  },
+  {
+   "slug": "lentils",
+   "pattern": "lentil|split pea|\\bdal\\b",
+   "flags": "i"
+  },
+  {
+   "slug": "tofu",
+   "pattern": "tofu|tempeh|seitan",
+   "flags": "i"
+  },
+  {
+   "slug": "chicken-thigh",
+   "pattern": "chicken thigh|drumstick|chicken leg|chicken wing|chicken quarter",
+   "flags": "i"
+  },
+  {
+   "slug": "mixed-vegetables",
+   "pattern": "vegetables|veggies|stir.fry mix|vegetable mix",
+   "flags": "i"
+  },
+  {
+   "slug": "chicken-broth",
+   "pattern": "chicken (broth|stock|bouillon|base)|bouillon|^broth|^stock|(vegetable|veggie) (broth|stock)|dashi|\\bbroth\\b|\\bstock\\b",
+   "flags": "i"
+  },
+  {
+   "slug": "chicken-breast",
+   "pattern": "chicken|rotisserie",
+   "flags": "i"
+  },
+  {
+   "slug": "ground-beef",
+   "pattern": "ground (beef|turkey|pork|meat|lamb|chicken)|hamburger|minced (beef|meat)|lean beef|meatball",
+   "flags": "i"
+  },
+  {
+   "slug": "beef",
+   "pattern": "beef|steak|roast|brisket|sirloin|ribeye|chuck|short rib|flank|tenderloin|veal",
+   "flags": "i"
+  },
+  {
+   "slug": "pork",
+   "pattern": "pork|\\bribs?\\b|\\bloin\\b|pork chop",
+   "flags": "i"
+  },
+  {
+   "slug": "bacon",
+   "pattern": "bacon|pancetta|guanciale|lardon",
+   "flags": "i"
+  },
+  {
+   "slug": "sausage",
+   "pattern": "sausage|chorizo|hot dog|kielbasa|bratwurst|pepperoni|salami|andouille",
+   "flags": "i"
+  },
+  {
+   "slug": "ham",
+   "pattern": "\\bham\\b|prosciutto|deli meat|jam\u00f3n|jamon",
+   "flags": "i"
+  },
+  {
+   "slug": "turkey",
+   "pattern": "turkey|duck|lamb|goat|venison",
+   "flags": "i"
+  },
+  {
+   "slug": "shrimp",
+   "pattern": "shrimp|prawn|crab|lobster|scallop|crawfish|clam|mussel|oyster|squid|calamari",
+   "flags": "i"
+  },
+  {
+   "slug": "salmon",
+   "pattern": "salmon|trout|steelhead",
+   "flags": "i"
+  },
+  {
+   "slug": "fish",
+   "pattern": "fish|\\bcod\\b|tilapia|halibut|tuna|sardine|anchov|mackerel|snapper|bass|haddock|mahi|seafood|catfish",
+   "flags": "i"
+  },
+  {
+   "slug": "parsley",
+   "pattern": "parsley",
+   "flags": "i"
+  },
+  {
+   "slug": "cilantro",
+   "pattern": "cilantro|coriander",
+   "flags": "i"
+  },
+  {
+   "slug": "basil",
+   "pattern": "basil",
+   "flags": "i"
+  },
+  {
+   "slug": "mint",
+   "pattern": "mint|shiso|perilla",
+   "flags": "i"
+  },
+  {
+   "slug": "thyme",
+   "pattern": "thyme",
+   "flags": "i"
+  },
+  {
+   "slug": "rosemary",
+   "pattern": "rosemary",
+   "flags": "i"
+  },
+  {
+   "slug": "oregano",
+   "pattern": "oregano|marjoram",
+   "flags": "i"
+  },
+  {
+   "slug": "sage",
+   "pattern": "\\bsage\\b",
+   "flags": "i"
+  },
+  {
+   "slug": "dill",
+   "pattern": "dill|tarragon|fennel",
+   "flags": "i"
+  },
+  {
+   "slug": "bay-leaf",
+   "pattern": "bay leaf|bay leave|laurel",
+   "flags": "i"
+  },
+  {
+   "slug": "salt",
+   "pattern": "\\bsalt\\b|brine",
+   "flags": "i"
+  },
+  {
+   "slug": "black-pepper",
+   "pattern": "pepper",
+   "flags": "i"
+  },
+  {
+   "slug": "almonds",
+   "pattern": "almond",
+   "flags": "i"
+  },
+  {
+   "slug": "pecans",
+   "pattern": "pecan",
+   "flags": "i"
+  },
+  {
+   "slug": "walnuts",
+   "pattern": "walnut",
+   "flags": "i"
+  },
+  {
+   "slug": "cashews",
+   "pattern": "cashew",
+   "flags": "i"
+  },
+  {
+   "slug": "peanuts",
+   "pattern": "peanut",
+   "flags": "i"
+  },
+  {
+   "slug": "pine-nuts",
+   "pattern": "pine nut|pistachio|hazelnut|macadamia|chestnut|brazil nut|^nuts?$|mixed nuts",
+   "flags": "i"
+  },
+  {
+   "slug": "jam",
+   "pattern": "jam|jelly|preserve|marmalade|fruit spread|apple butter|lemon curd|caramel|dulce|marzipan|frosting|icing",
+   "flags": "i"
+  },
+  {
+   "slug": "gelatin",
+   "pattern": "gelatin|agar|pectin|xanthan|\\bgum\\b",
+   "flags": "i"
+  }
+ ],
+ "fallback": "generic-jar"
+}

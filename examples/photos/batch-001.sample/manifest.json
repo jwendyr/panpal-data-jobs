@@ -1,0 +1,32 @@
+{
+ "job": "photos",
+ "batch": "batch-001",
+ "images": [
+  {
+   "recipe_id": 15043,
+   "file": "15043.webp",
+   "model": "GPT Image 2.6 (Higgsfield gpt_image_2_6)",
+   "prompt": "Napa cabbage egg drop soup in a white ceramic soup bowl: clear golden vegetable broth with silky ribbons of egg, tender ribbons of Napa cabbage, finely sliced scallion on top, a pinch of white pepper. Spoon resting beside the bowl. Three-quarter overhead angle. Leave calm empty space at the top and bottom of the frame. Photorealistic editorial food photograph, 9:16 vertical portrait, natural window light from the side, shallow depth of field, soft shadows, appetizing and fresh, visible texture. Plain linen or wooden surface, clean uncluttered background. No text, no watermark, no logos, no people, no hands.",
+   "ai_generated": true,
+   "serve_ware": "soup-bowl"
+  },
+  {
+   "recipe_id": 18201,
+   "file": "18201.webp",
+   "model": "GPT Image 2.6 (Higgsfield gpt_image_2_6)",
+   "prompt": "Thai red curry noodle soup served in a deep white ceramic soup bowl: rice noodles in a creamy coral-orange coconut red curry broth with thin slices of white onion, fresh ginger, garlic, topped with fresh cilantro leaves, lime wedge and a drizzle of chili oil. Steam rising lightly. Three-quarter overhead angle. Leave calm empty space at the top and bottom of the frame. Photorealistic editorial food photograph, 9:16 vertical portrait, natural window light from the side, shallow depth of field, soft shadows, appetizing and fresh, visible texture. Plain linen or wooden surface, clean uncluttered background. No text, no watermark, no logos, no people, no hands.",
+   "ai_generated": true,
+   "serve_ware": "soup-bowl"
+  },
+  {
+   "recipe_id": 30546,
+   "file": "30546.webp",
+   "model": "GPT Image 2.6 (Higgsfield gpt_image_2_6)",
+   "prompt": "A stack of classic peanut butter cookies with the crisscross fork pattern, golden brown with slightly crackled tops, on a matte ceramic dessert plate, a few cookies scattered on the surface and a small spoon of peanut butter beside it. Slightly low three-quarter angle. Leave calm empty space at the top and bottom of the frame. Photorealistic editorial food photograph, 9:16 vertical portrait, natural window light from the side, shallow depth of field, soft shadows, appetizing and fresh, visible texture. Plain linen or wooden surface, clean uncluttered background. No text, no watermark, no logos, no people, no hands.",
+   "ai_generated": true,
+   "serve_ware": "dessert-plate"
+  }
+ ],
+ "skipped": [],
+ "notes": "Sample of 3 recipes. Generated at 2k 9:16 (1520x2688), center-cropped 4 px each side and resized to 1080x1920 with Lanczos, saved as WebP."
+}

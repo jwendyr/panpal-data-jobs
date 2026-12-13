@@ -1,0 +1,108 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "restyle manifest",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "job",
+  "batch",
+  "images"
+ ],
+ "properties": {
+  "job": {
+   "const": "restyle"
+  },
+  "batch": {
+   "type": "string",
+   "pattern": "^batch-[0-9]{3}$"
+  },
+  "images": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "recipe_id",
+     "file",
+     "model",
+     "prompt",
+     "ai_generated",
+     "serve_ware",
+     "reference_url"
+    ],
+    "properties": {
+     "recipe_id": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "file": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.webp$"
+     },
+     "model": {
+      "type": "string",
+      "minLength": 2
+     },
+     "prompt": {
+      "type": "string",
+      "minLength": 30
+     },
+     "ai_generated": {
+      "const": true
+     },
+     "serve_ware": {
+      "type": "string",
+      "enum": [
+       "dinner-plate",
+       "dessert-plate",
+       "pasta-bowl",
+       "soup-bowl",
+       "ramen-bowl",
+       "rice-bowl",
+       "serving-bowl",
+       "platter",
+       "cake-stand",
+       "pie-server",
+       "gravy-boat",
+       "ramekin",
+       "serving-skillet",
+       "serving-board",
+       "salad-servers",
+       "mug",
+       "wine-glass",
+       "tumbler"
+      ]
+     },
+     "reference_url": {
+      "type": "string",
+      "pattern": "^https?://"
+     }
+    }
+   }
+  },
+  "skipped": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "recipe_id",
+     "reason"
+    ],
+    "properties": {
+     "recipe_id": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "reason": {
+      "type": "string",
+      "minLength": 5
+     }
+    }
+   }
+  },
+  "notes": {
+   "type": "string"
+  }
+ }
+}

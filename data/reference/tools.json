@@ -1,0 +1,807 @@
+{
+ "version": 2,
+ "generated": "2026-12-13",
+ "note": "ONE vocabulary for the tools job. type prep = used while cooking; type serve = serving ware. can_serve=true means a prep tool may also be listed with role serve (for example serving straight from the skillet).",
+ "tools": [
+  {
+   "slug": "skillet",
+   "name": "Skillet",
+   "type": "prep",
+   "aliases": [
+    "skillet",
+    "frying pan",
+    "fry pan",
+    "saute pan",
+    "saut\u00e9 pan",
+    "cast iron"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "chefs-knife",
+   "name": "Chef's Knife",
+   "type": "prep",
+   "aliases": [
+    "chef's knife",
+    "chef knife",
+    "knife"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "dutch-oven",
+   "name": "Dutch Oven",
+   "type": "prep",
+   "aliases": [
+    "dutch oven",
+    "casserole",
+    "braising pot"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "wok",
+   "name": "Wok",
+   "type": "prep",
+   "aliases": [
+    "wok"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "saucepan",
+   "name": "Saucepan",
+   "type": "prep",
+   "aliases": [
+    "saucepan",
+    "sauce pan",
+    "small pot",
+    "pot"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "stockpot",
+   "name": "Stockpot",
+   "type": "prep",
+   "aliases": [
+    "stockpot",
+    "stock pot",
+    "large pot",
+    "soup pot",
+    "large saucepan",
+    "pasta pot"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "sheet-pan",
+   "name": "Sheet Pan",
+   "type": "prep",
+   "aliases": [
+    "sheet pan",
+    "baking sheet",
+    "baking tray",
+    "cookie sheet",
+    "rimmed baking"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "cutting-board",
+   "name": "Cutting Board",
+   "type": "prep",
+   "aliases": [
+    "cutting board",
+    "chopping board"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "thermometer",
+   "name": "Thermometer",
+   "type": "prep",
+   "aliases": [
+    "thermometer",
+    "instant-read"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "kitchen-scale",
+   "name": "Kitchen Scale",
+   "type": "prep",
+   "aliases": [
+    "kitchen scale",
+    "food scale",
+    "digital scale"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "kitchen-shears",
+   "name": "Kitchen Shears",
+   "type": "prep",
+   "aliases": [
+    "kitchen shears",
+    "kitchen scissors",
+    "shears"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "vegetable-peeler",
+   "name": "Peeler",
+   "type": "prep",
+   "aliases": [
+    "peeler",
+    "vegetable peeler"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "tongs",
+   "name": "Tongs",
+   "type": "prep",
+   "aliases": [
+    "tongs"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "fish-spatula",
+   "name": "Fish Spatula",
+   "type": "prep",
+   "aliases": [
+    "fish spatula",
+    "fish turner",
+    "metal spatula",
+    "flip",
+    "turner"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "zester",
+   "name": "Zester",
+   "type": "prep",
+   "aliases": [
+    "zester",
+    "microplane",
+    "fine grater",
+    "rasp"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "can-opener",
+   "name": "Can Opener",
+   "type": "prep",
+   "aliases": [
+    "can opener"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "knife-sharpener",
+   "name": "Sharpener",
+   "type": "prep",
+   "aliases": [
+    "sharpener",
+    "whetstone",
+    "honing"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "blender",
+   "name": "Blender",
+   "type": "prep",
+   "aliases": [
+    "blender",
+    "blend until smooth",
+    "puree"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "food-processor",
+   "name": "Food Processor",
+   "type": "prep",
+   "aliases": [
+    "food processor",
+    "pulse"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "stand-mixer",
+   "name": "Stand Mixer",
+   "type": "prep",
+   "aliases": [
+    "stand mixer",
+    "electric mixer",
+    "hand mixer",
+    "mixer",
+    "beat with"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "rice-cooker",
+   "name": "Rice Cooker",
+   "type": "prep",
+   "aliases": [
+    "rice cooker"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "pressure-cooker",
+   "name": "Pressure Cooker",
+   "type": "prep",
+   "aliases": [
+    "pressure cooker",
+    "instant pot",
+    "multi-cooker"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "meat-grinder",
+   "name": "Meat Grinder",
+   "type": "prep",
+   "aliases": [
+    "meat grinder",
+    "grind the meat"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "vacuum-sealer",
+   "name": "Vacuum Sealer",
+   "type": "prep",
+   "aliases": [
+    "vacuum seal"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "gooseneck-kettle",
+   "name": "Kettle",
+   "type": "prep",
+   "aliases": [
+    "kettle",
+    "gooseneck"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "espresso-machine",
+   "name": "Espresso Maker",
+   "type": "prep",
+   "aliases": [
+    "espresso machine",
+    "espresso maker"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "coffee-grinder",
+   "name": "Coffee Grinder",
+   "type": "prep",
+   "aliases": [
+    "coffee grinder",
+    "burr grinder"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "pour-over-dripper",
+   "name": "Pour-Over",
+   "type": "prep",
+   "aliases": [
+    "pour over",
+    "dripper",
+    "coffee maker"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "yixing-teapot",
+   "name": "Teapot",
+   "type": "prep",
+   "aliases": [
+    "teapot",
+    "tea pot"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "mixing-bowl",
+   "name": "Mixing Bowl",
+   "type": "prep",
+   "aliases": [
+    "mixing bowl",
+    "large bowl",
+    "medium bowl",
+    "small bowl",
+    "bowl"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "whisk",
+   "name": "Whisk",
+   "type": "prep",
+   "aliases": [
+    "whisk",
+    "whisking",
+    "beat the eggs",
+    "beat eggs"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "measuring-cups",
+   "name": "Measuring Cups",
+   "type": "prep",
+   "aliases": [
+    "measuring cup"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "measuring-spoons",
+   "name": "Measuring Spoons",
+   "type": "prep",
+   "aliases": [
+    "measuring spoon"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "wooden-spoon",
+   "name": "Wooden Spoon",
+   "type": "prep",
+   "aliases": [
+    "wooden spoon",
+    "spoon",
+    "stir"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "silicone-spatula",
+   "name": "Spatula",
+   "type": "prep",
+   "aliases": [
+    "silicone spatula",
+    "rubber spatula",
+    "spatula",
+    "scrape"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "baking-dish",
+   "name": "Baking Dish",
+   "type": "prep",
+   "aliases": [
+    "baking dish",
+    "casserole dish",
+    "9x13",
+    "8x8",
+    "baking pan",
+    "roasting pan"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "box-grater",
+   "name": "Box Grater",
+   "type": "prep",
+   "aliases": [
+    "box grater",
+    "grater",
+    "grate"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "colander",
+   "name": "Colander",
+   "type": "prep",
+   "aliases": [
+    "colander",
+    "drain"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "rolling-pin",
+   "name": "Rolling Pin",
+   "type": "prep",
+   "aliases": [
+    "rolling pin",
+    "roll out"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "ladle",
+   "name": "Ladle",
+   "type": "prep",
+   "aliases": [
+    "ladle"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "slotted-spoon",
+   "name": "Slotted Spoon",
+   "type": "prep",
+   "aliases": [
+    "slotted spoon",
+    "skimmer"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "potato-masher",
+   "name": "Potato Masher",
+   "type": "prep",
+   "aliases": [
+    "potato masher",
+    "masher",
+    "mash"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "loaf-pan",
+   "name": "Loaf Pan",
+   "type": "prep",
+   "aliases": [
+    "loaf pan",
+    "bread pan"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "muffin-tin",
+   "name": "Muffin Tin",
+   "type": "prep",
+   "aliases": [
+    "muffin tin",
+    "muffin pan",
+    "cupcake"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "cooling-rack",
+   "name": "Cooling Rack",
+   "type": "prep",
+   "aliases": [
+    "cooling rack",
+    "wire rack"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "oven",
+   "name": "Oven",
+   "type": "prep",
+   "aliases": [
+    "oven",
+    "preheat",
+    "bake"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "paring-knife",
+   "name": "Paring Knife",
+   "type": "prep",
+   "aliases": [
+    "paring knife"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "bread-knife",
+   "name": "Bread Knife",
+   "type": "prep",
+   "aliases": [
+    "bread knife",
+    "serrated knife"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "fine-mesh-strainer",
+   "name": "Strainer",
+   "type": "prep",
+   "aliases": [
+    "strainer",
+    "sieve",
+    "sift",
+    "fine-mesh"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "pastry-brush",
+   "name": "Pastry Brush",
+   "type": "prep",
+   "aliases": [
+    "pastry brush",
+    "brush"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "citrus-juicer",
+   "name": "Citrus Juicer",
+   "type": "prep",
+   "aliases": [
+    "citrus juicer",
+    "juicer",
+    "squeeze"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "microwave",
+   "name": "Microwave",
+   "type": "prep",
+   "aliases": [
+    "microwave"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "air-fryer",
+   "name": "Air Fryer",
+   "type": "prep",
+   "aliases": [
+    "air fryer"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "slow-cooker",
+   "name": "Slow Cooker",
+   "type": "prep",
+   "aliases": [
+    "slow cooker",
+    "crock pot",
+    "crockpot"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "pie-dish",
+   "name": "Pie Dish",
+   "type": "prep",
+   "aliases": [
+    "pie dish",
+    "pie plate",
+    "pie pan"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "mortar-pestle",
+   "name": "Mortar & Pestle",
+   "type": "prep",
+   "aliases": [
+    "mortar",
+    "pestle"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "salad-spinner",
+   "name": "Salad Spinner",
+   "type": "prep",
+   "aliases": [
+    "salad spinner"
+   ],
+   "can_serve": false
+  },
+  {
+   "slug": "generic-tool",
+   "name": "Kitchen Tool",
+   "type": "prep",
+   "aliases": [],
+   "can_serve": false
+  },
+  {
+   "slug": "dinner-plate",
+   "name": "Dinner Plate",
+   "type": "serve",
+   "aliases": [
+    "plate",
+    "dinner plates"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "dessert-plate",
+   "name": "Dessert Plate",
+   "type": "serve",
+   "aliases": [
+    "dessert plates",
+    "small plate"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "pasta-bowl",
+   "name": "Pasta Bowl",
+   "type": "serve",
+   "aliases": [
+    "pasta bowls",
+    "shallow bowl"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "soup-bowl",
+   "name": "Soup Bowl",
+   "type": "serve",
+   "aliases": [
+    "soup bowls",
+    "bowl of soup"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "ramen-bowl",
+   "name": "Ramen Bowl",
+   "type": "serve",
+   "aliases": [
+    "ramen bowls",
+    "noodle bowl"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "rice-bowl",
+   "name": "Rice Bowl",
+   "type": "serve",
+   "aliases": [
+    "rice bowls"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "serving-bowl",
+   "name": "Serving Bowl",
+   "type": "serve",
+   "aliases": [
+    "serving bowl",
+    "salad bowl",
+    "large bowl for serving"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "platter",
+   "name": "Platter",
+   "type": "serve",
+   "aliases": [
+    "serving platter",
+    "platters",
+    "large platter"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "cake-stand",
+   "name": "Cake Stand",
+   "type": "serve",
+   "aliases": [
+    "cake plate",
+    "cake stand"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "pie-server",
+   "name": "Pie Server",
+   "type": "serve",
+   "aliases": [
+    "pie spatula",
+    "cake server"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "gravy-boat",
+   "name": "Gravy Boat",
+   "type": "serve",
+   "aliases": [
+    "gravy boat",
+    "sauce boat"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "ramekin",
+   "name": "Ramekin",
+   "type": "serve",
+   "aliases": [
+    "ramekins",
+    "custard cup"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "serving-skillet",
+   "name": "Serving Skillet",
+   "type": "serve",
+   "aliases": [
+    "serve in the skillet",
+    "cast iron skillet for serving"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "serving-board",
+   "name": "Serving Board",
+   "type": "serve",
+   "aliases": [
+    "serving board",
+    "charcuterie board",
+    "cutting board for serving"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "salad-servers",
+   "name": "Salad Servers",
+   "type": "serve",
+   "aliases": [
+    "salad tongs",
+    "salad servers"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "mug",
+   "name": "Mug",
+   "type": "serve",
+   "aliases": [
+    "mugs",
+    "coffee mug",
+    "cup"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "wine-glass",
+   "name": "Wine Glass",
+   "type": "serve",
+   "aliases": [
+    "wine glasses",
+    "glass"
+   ],
+   "can_serve": true
+  },
+  {
+   "slug": "tumbler",
+   "name": "Tumbler",
+   "type": "serve",
+   "aliases": [
+    "tumblers",
+    "highball glass",
+    "drinking glass",
+    "glasses"
+   ],
+   "can_serve": true
+  }
+ ]
+}

@@ -1,0 +1,961 @@
+{
+ "generated": "2026-12-13",
+ "method": "Hand extraction by the PanPal owner team for 20 pilot recipes. Same format as the tools output files (role added).",
+ "recipes": [
+  {
+   "recipe_id": 11982,
+   "slug": "oven-baked-chicken-breast",
+   "title": "Oven Baked Chicken Breast",
+   "tools": [
+    {
+     "slug": "oven",
+     "required": true,
+     "steps": [
+      0,
+      5
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "rolling-pin",
+     "required": false,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "sheet-pan",
+     "required": true,
+     "steps": [
+      3
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "thermometer",
+     "required": false,
+     "steps": [
+      5
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "mixing-bowl",
+     "required": false,
+     "steps": [
+      2
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 12739,
+   "slug": "perfect-vanilla-cupcake-recipe",
+   "title": "Perfect Vanilla Cupcake Recipe",
+   "tools": [
+    {
+     "slug": "oven",
+     "required": true,
+     "steps": [
+      0,
+      5
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "muffin-tin",
+     "required": true,
+     "steps": [
+      0,
+      4
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "mixing-bowl",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "whisk",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "stand-mixer",
+     "required": true,
+     "steps": [
+      2,
+      3,
+      4
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "silicone-spatula",
+     "required": false,
+     "steps": [
+      2,
+      3
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "cooling-rack",
+     "required": true,
+     "steps": [
+      5
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 13206,
+   "slug": "the-best-apple-pie-recipe",
+   "title": "The BEST Apple Pie Recipe",
+   "tools": [
+    {
+     "slug": "oven",
+     "required": true,
+     "steps": [
+      0,
+      5
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "saucepan",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "whisk",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "mixing-bowl",
+     "required": true,
+     "steps": [
+      2
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "rolling-pin",
+     "required": true,
+     "steps": [
+      3,
+      4
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "pie-dish",
+     "required": true,
+     "steps": [
+      3
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "pastry-brush",
+     "required": true,
+     "steps": [
+      4
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "vegetable-peeler",
+     "required": false,
+     "steps": [
+      2
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "paring-knife",
+     "required": false,
+     "steps": [
+      2
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 13321,
+   "slug": "classic-slow-cooker-chili-recipe",
+   "title": "Classic Slow Cooker Chili Recipe",
+   "tools": [
+    {
+     "slug": "skillet",
+     "required": true,
+     "steps": [
+      0,
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "silicone-spatula",
+     "required": false,
+     "steps": [
+      0
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "slow-cooker",
+     "required": true,
+     "steps": [
+      1,
+      2
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 14205,
+   "slug": "moist-banana-bread-recipe",
+   "title": "Moist Banana Bread Recipe",
+   "tools": [
+    {
+     "slug": "oven",
+     "required": true,
+     "steps": [
+      0,
+      4
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "loaf-pan",
+     "required": true,
+     "steps": [
+      0,
+      4
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "skillet",
+     "required": true,
+     "steps": [
+      0
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "mixing-bowl",
+     "required": true,
+     "steps": [
+      1,
+      3
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "whisk",
+     "required": true,
+     "steps": [
+      3
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "cooling-rack",
+     "required": true,
+     "steps": [
+      4
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "cutting-board",
+     "required": false,
+     "steps": [
+      0
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "chefs-knife",
+     "required": false,
+     "steps": [
+      0
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 14329,
+   "slug": "meatloaf-recipe-7614",
+   "title": "Meatloaf Recipe",
+   "tools": [
+    {
+     "slug": "oven",
+     "required": true,
+     "steps": [
+      0,
+      3,
+      5
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "sheet-pan",
+     "required": true,
+     "steps": [
+      0,
+      3
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "skillet",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "mixing-bowl",
+     "required": true,
+     "steps": [
+      2,
+      4
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "thermometer",
+     "required": true,
+     "steps": [
+      5
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "cutting-board",
+     "required": false,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "chefs-knife",
+     "required": false,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 16335,
+   "slug": "the-best-zucchini-bread",
+   "title": "The Best Zucchini Bread",
+   "tools": [
+    {
+     "slug": "oven",
+     "required": true,
+     "steps": [
+      0,
+      4
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "loaf-pan",
+     "required": true,
+     "steps": [
+      0,
+      4
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "mixing-bowl",
+     "required": true,
+     "steps": [
+      1,
+      2
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "whisk",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "box-grater",
+     "required": true,
+     "steps": [
+      2
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "cooling-rack",
+     "required": true,
+     "steps": [
+      5
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 16459,
+   "slug": "copy-cat-cracker-barrel-hashbrown-casserole-recipe",
+   "title": "Copy Cat Cracker Barrel Hashbrown Casserole Recipe",
+   "tools": [
+    {
+     "slug": "oven",
+     "required": true,
+     "steps": [
+      0,
+      3
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "baking-dish",
+     "required": true,
+     "steps": [
+      0,
+      2
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "mixing-bowl",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 16864,
+   "slug": "4-ingredient-chicken-rice-casserole",
+   "title": "4 Ingredient Chicken & Rice Casserole",
+   "tools": [
+    {
+     "slug": "oven",
+     "required": true,
+     "steps": [
+      0,
+      4
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "baking-dish",
+     "required": true,
+     "steps": [
+      1,
+      4
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "measuring-cups",
+     "required": false,
+     "steps": [
+      3
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 17078,
+   "slug": "the-best-chili-recipe",
+   "title": "The Best Chili Recipe",
+   "tools": [
+    {
+     "slug": "stockpot",
+     "required": true,
+     "steps": [
+      1,
+      2
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "cutting-board",
+     "required": false,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "chefs-knife",
+     "required": false,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 17152,
+   "slug": "easy-tuna-casserole",
+   "title": "Easy Tuna Casserole",
+   "tools": [
+    {
+     "slug": "oven",
+     "required": true,
+     "steps": [
+      0,
+      5
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "stockpot",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "colander",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "skillet",
+     "required": true,
+     "steps": [
+      2
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "mixing-bowl",
+     "required": true,
+     "steps": [
+      3
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "baking-dish",
+     "required": true,
+     "steps": [
+      4,
+      5
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 17200,
+   "slug": "easy-stuffing-recipe",
+   "title": "Easy Stuffing Recipe",
+   "tools": [
+    {
+     "slug": "oven",
+     "required": true,
+     "steps": [
+      0,
+      5
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "skillet",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "mixing-bowl",
+     "required": true,
+     "steps": [
+      2,
+      3
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "baking-dish",
+     "required": true,
+     "steps": [
+      4,
+      5
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 17471,
+   "slug": "the-best-meatloaf-recipe",
+   "title": "The Best Meatloaf Recipe",
+   "tools": [
+    {
+     "slug": "oven",
+     "required": true,
+     "steps": [
+      0,
+      4,
+      5
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "sheet-pan",
+     "required": true,
+     "steps": [
+      0,
+      4
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "skillet",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "mixing-bowl",
+     "required": true,
+     "steps": [
+      2,
+      3
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 17499,
+   "slug": "classic-chicken-salad",
+   "title": "Classic Chicken Salad",
+   "tools": [
+    {
+     "slug": "mixing-bowl",
+     "required": true,
+     "steps": [
+      0
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 17524,
+   "slug": "hashbrown-breakfast-casserole",
+   "title": "Hashbrown Breakfast Casserole",
+   "tools": [
+    {
+     "slug": "oven",
+     "required": true,
+     "steps": [
+      0,
+      6
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "baking-dish",
+     "required": true,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "skillet",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "wooden-spoon",
+     "required": false,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "mixing-bowl",
+     "required": true,
+     "steps": [
+      3
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "whisk",
+     "required": true,
+     "steps": [
+      3
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 18202,
+   "slug": "easy-homemade-lasagna",
+   "title": "Easy Homemade Lasagna",
+   "tools": [
+    {
+     "slug": "oven",
+     "required": true,
+     "steps": [
+      0,
+      5,
+      6
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "stockpot",
+     "required": true,
+     "steps": [
+      0
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "colander",
+     "required": true,
+     "steps": [
+      0
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "skillet",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "dutch-oven",
+     "required": false,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "mixing-bowl",
+     "required": true,
+     "steps": [
+      3
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "baking-dish",
+     "required": true,
+     "steps": [
+      4,
+      5,
+      6
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 18665,
+   "slug": "sweet-potato-casserole-2245",
+   "title": "Sweet Potato Casserole",
+   "tools": [
+    {
+     "slug": "oven",
+     "required": true,
+     "steps": [
+      0,
+      5
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "baking-dish",
+     "required": true,
+     "steps": [
+      0,
+      3
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "saucepan",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "colander",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "potato-masher",
+     "required": true,
+     "steps": [
+      2
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "mixing-bowl",
+     "required": true,
+     "steps": [
+      2,
+      3
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 19920,
+   "slug": "quick-amp-easy-banana-muffins",
+   "title": "Quick &amp; Easy Banana Muffins",
+   "tools": [
+    {
+     "slug": "oven",
+     "required": true,
+     "steps": [
+      0,
+      2
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "muffin-tin",
+     "required": true,
+     "steps": [
+      0,
+      2
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "mixing-bowl",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "whisk",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "stand-mixer",
+     "required": false,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 24339,
+   "slug": "arugula-white-bean-and-roasted-red-pepper-salad",
+   "title": "Arugula, White Bean and Roasted Red Pepper Salad",
+   "tools": [
+    {
+     "slug": "mixing-bowl",
+     "required": true,
+     "steps": [
+      0,
+      1
+     ],
+     "role": "prep"
+    },
+    {
+     "slug": "whisk",
+     "required": true,
+     "steps": [
+      1
+     ],
+     "role": "prep"
+    }
+   ]
+  },
+  {
+   "recipe_id": 24413,
+   "slug": "garlic-lime-shrimp",
+   "title": "Garlic Lime Shrimp",
+   "tools": [
+    {
+     "slug": "skillet",
+     "required": true,
+     "steps": [
+      0
+     ],
+     "role": "prep"
+    }
+   ]
+  }
+ ]
+}

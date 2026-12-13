@@ -1,0 +1,82 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "translate output",
+ "type": "object",
+ "required": [
+  "job",
+  "batch",
+  "recipes"
+ ],
+ "properties": {
+  "job": {
+   "const": "translate"
+  },
+  "batch": {
+   "type": "string",
+   "pattern": "^batch-[0-9]{3}$"
+  },
+  "recipes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "recipe_id",
+     "title_en",
+     "description_en",
+     "ingredients_en",
+     "steps_en"
+    ],
+    "properties": {
+     "recipe_id": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "title_en": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 160
+     },
+     "description_en": {
+      "type": "string",
+      "maxLength": 800
+     },
+     "ingredients_en": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "amount",
+        "unit",
+        "name"
+       ],
+       "properties": {
+        "amount": {
+         "type": "string"
+        },
+        "unit": {
+         "type": "string"
+        },
+        "name": {
+         "type": "string",
+         "minLength": 1
+        }
+       }
+      }
+     },
+     "steps_en": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "notes": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

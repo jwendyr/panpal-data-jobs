@@ -1,0 +1,307 @@
+{
+ "job": "translate",
+ "batch": "batch-001",
+ "recipes": [
+  {
+   "recipe_id": 27751,
+   "title_en": "No-Oven Chocolate Cake with Simple Ingredients",
+   "description_en": "An easy chocolate cake recipe made without an oven, using simple ingredients that are easy to find.",
+   "ingredients_en": [
+    {
+     "amount": "200",
+     "unit": "g",
+     "name": "cake flour (low-protein flour)"
+    },
+    {
+     "amount": "100",
+     "unit": "g",
+     "name": "granulated sugar"
+    },
+    {
+     "amount": "30",
+     "unit": "g",
+     "name": "cocoa powder"
+    },
+    {
+     "amount": "1",
+     "unit": "tsp",
+     "name": "baking powder"
+    },
+    {
+     "amount": "100",
+     "unit": "ml",
+     "name": "milk"
+    },
+    {
+     "amount": "50",
+     "unit": "ml",
+     "name": "vegetable oil"
+    },
+    {
+     "amount": "1",
+     "unit": "",
+     "name": "egg"
+    },
+    {
+     "amount": "0.5",
+     "unit": "tsp",
+     "name": "salt"
+    }
+   ],
+   "steps_en": [
+    "Mix the flour, sugar, cocoa powder, and baking powder in a bowl.",
+    "Add the milk, oil, and egg, and stir until evenly combined.",
+    "Pour the batter into a microwave-safe container.",
+    "Microwave for 2-3 minutes, or until cooked through."
+   ],
+   "notes": "Origin is English machine-translated to Indonesian and no English original is stored; translated back to natural English."
+  },
+  {
+   "recipe_id": 46102,
+   "title_en": "Padang-Style Fried Egg Chicken (Ayam Goreng Telur)",
+   "description_en": "A recipe inspired by Mommy Icha (Cooking with Love), slightly modified 😊😊",
+   "ingredients_en": [
+    {
+     "amount": "1/2",
+     "unit": "kg",
+     "name": "chicken"
+    },
+    {
+     "amount": "1",
+     "unit": "",
+     "name": "egg"
+    },
+    {
+     "amount": "",
+     "unit": "",
+     "name": "salt, to taste"
+    },
+    {
+     "amount": "",
+     "unit": "",
+     "name": "water"
+    },
+    {
+     "amount": "6",
+     "unit": "cloves",
+     "name": "shallots"
+    },
+    {
+     "amount": "5",
+     "unit": "cloves",
+     "name": "garlic"
+    },
+    {
+     "amount": "2",
+     "unit": "",
+     "name": "thumb-size pieces ginger"
+    },
+    {
+     "amount": "2",
+     "unit": "",
+     "name": "thumb-size pieces turmeric"
+    },
+    {
+     "amount": "2",
+     "unit": "",
+     "name": "thumb-size pieces galangal"
+    },
+    {
+     "amount": "1/2",
+     "unit": "tsp",
+     "name": "pepper"
+    },
+    {
+     "amount": "1",
+     "unit": "tsp",
+     "name": "coriander seeds"
+    }
+   ],
+   "steps_en": [
+    "Wash the chicken well, then boil it in water to remove impurities, and discard the water.",
+    "Grind the spices into a fine paste, add it to the chicken, and add water (enough to come about halfway up the chicken). Add salt.",
+    "Simmer the chicken until only a little of the cooking liquid is left, then push the chicken to the side of the pan.",
+    "Add the egg to the remaining liquid and stir quickly so it does not clump, then mix it in with the chicken.",
+    "Keep cooking until the liquid has dried up. It can then be fried right away or stored in the refrigerator."
+   ],
+   "notes": "Spice amounts given as 'ruas' (a finger-joint length of root) are rendered as 'thumb-size pieces'. 'Ungkep' is rendered as simmer."
+  },
+  {
+   "recipe_id": 77,
+   "title_en": "Parsley Pesto Pasta with Peas",
+   "description_en": "Parsley pesto pasta with peas offers a bright and refreshing flavor, perfect for spring and summer. It can be served as a main course or alongside roasted dishes.",
+   "ingredients_en": [
+    {
+     "amount": "1",
+     "unit": "bunch",
+     "name": "flat leaf Italian parsley (about 2-3 cups, loosely packed)"
+    },
+    {
+     "amount": "1",
+     "unit": "",
+     "name": "fresh lemon"
+    },
+    {
+     "amount": "1/2",
+     "unit": "cup",
+     "name": "grated or shredded Parmesan"
+    },
+    {
+     "amount": "2",
+     "unit": "cloves",
+     "name": "garlic"
+    },
+    {
+     "amount": "",
+     "unit": "",
+     "name": "salt and pepper"
+    },
+    {
+     "amount": "1/4",
+     "unit": "cup",
+     "name": "olive oil"
+    },
+    {
+     "amount": "1",
+     "unit": "lb",
+     "name": "pasta, any short or long shape"
+    },
+    {
+     "amount": "1",
+     "unit": "cup",
+     "name": "frozen peas"
+    }
+   ],
+   "steps_en": [
+    "Rinse the parsley well to remove any dirt, then pat it dry with a clean, lint-free towel. Trim the ends of the stems and put the rest, leaves and stems, in the bowl of a food processor.",
+    "Zest and juice the lemon. Add half of the zest and about 2 tablespoons of juice to the food processor, along with the Parmesan, the peeled garlic cloves, and a little fresh pepper (about 15 turns of the pepper mill).",
+    "Pulse until everything is finely chopped and combined. With the processor running, drizzle in the olive oil in a thin stream as the mixture comes together. Once the oil is mixed in, add salt to taste. I added about 1/4 tsp.",
+    "Bring a pot of water to a boil for the pasta. Once boiling, add the pasta and cook until al dente. At the end of the cooking time, add the frozen peas and stir to combine. Leave the peas in the hot water with the pasta for about a minute, then drain the pasta and peas in a colander.",
+    "Let the pasta cool until it no longer gives off much steam. Transfer the drained pasta to a bowl and add the parsley pesto. Toss to combine and serve warm. Sprinkle a pinch of the remaining lemon zest over each serving."
+   ],
+   "notes": "Title and description already existed in English (english-origin recipe), copied unchanged. Price annotations like ($0.89) removed from ingredient names; ingredient 7 ('Semacam spageti') translated as 'pasta, any short or long shape'."
+  },
+  {
+   "recipe_id": 46103,
+   "title_en": "Sayur Asem (Sour Vegetable Soup)",
+   "description_en": "Sayur Asem recipe.",
+   "ingredients_en": [
+    {
+     "amount": "1",
+     "unit": "pack",
+     "name": "sayur asem mixed vegetables"
+    },
+    {
+     "amount": "2",
+     "unit": "sheets",
+     "name": "Indonesian bay leaves (daun salam)"
+    },
+    {
+     "amount": "2",
+     "unit": "pieces",
+     "name": "tamarind"
+    },
+    {
+     "amount": "2",
+     "unit": "cm",
+     "name": "galangal, bruised"
+    },
+    {
+     "amount": "8",
+     "unit": "cloves",
+     "name": "shallots"
+    },
+    {
+     "amount": "4",
+     "unit": "cloves",
+     "name": "garlic"
+    },
+    {
+     "amount": "3",
+     "unit": "",
+     "name": "Javanese bird's eye chilies"
+    },
+    {
+     "amount": "5",
+     "unit": "",
+     "name": "curly red chilies"
+    },
+    {
+     "amount": "3",
+     "unit": "",
+     "name": "candlenuts"
+    },
+    {
+     "amount": "1/2",
+     "unit": "tsp",
+     "name": "shrimp paste (terasi)"
+    },
+    {
+     "amount": "",
+     "unit": "",
+     "name": "sugar, salt, and flavor enhancer, to taste"
+    }
+   ],
+   "steps_en": [
+    "Bring water to a boil, add the ground spice paste, corn, peanuts, and papaya, and cook until done.",
+    "Add the melinjo leaves, long beans, and melinjo nuts.",
+    "Add sugar, salt, and seasoning powder, check the taste, and take off the heat."
+   ],
+   "notes": "Dish name kept in Indonesian with a short gloss. 'Penyedap' rendered as 'flavor enhancer'."
+  },
+  {
+   "recipe_id": 46093,
+   "title_en": "Padang-Style Green Chili Sambal (Sambal Ijo)",
+   "description_en": "Monday, June 24, 2019. What do you like most about Padang food? For me it's the green sambal 😁 It tastes different from the sambal on Java, which mostly uses red bird's eye chilies. This one uses large green chilies, so the heat isn't too \"intense\", which suits me since I don't like spicy food too much 😅 This time I made the full green chili version. If you want more heat, you can add green bird's eye chilies so the color stays pretty 😉 I usually make a big batch; leftovers go in the fridge and just need a quick stir-fry before using. It's delicious with warm rice and a fried egg 😍",
+   "ingredients_en": [
+    {
+     "amount": "250",
+     "unit": "g",
+     "name": "large green chilies"
+    },
+    {
+     "amount": "2",
+     "unit": "cloves",
+     "name": "garlic"
+    },
+    {
+     "amount": "4",
+     "unit": "cloves",
+     "name": "shallots"
+    },
+    {
+     "amount": "3",
+     "unit": "",
+     "name": "green tomatoes"
+    },
+    {
+     "amount": "1/2",
+     "unit": "tsp",
+     "name": "salt"
+    },
+    {
+     "amount": "1/2",
+     "unit": "tsp",
+     "name": "granulated sugar"
+    },
+    {
+     "amount": "1/2",
+     "unit": "tsp",
+     "name": "shrimp paste (terasi)"
+    },
+    {
+     "amount": "",
+     "unit": "",
+     "name": "oil for stir-frying, as needed"
+    }
+   ],
+   "steps_en": [
+    "Boil the green chilies, shallots, garlic, and green tomatoes until soft, then drain.",
+    "Grind with a mortar and pestle, but not too fine, so some texture remains. Add the salt, sugar, and shrimp paste and mix well.",
+    "Stir-fry with a little oil until fragrant and taste. When the flavor is right, turn off the heat and transfer to a bowl.",
+    "Padang-style green chili sambal is ready to serve 😊 Happy cooking 💕"
+   ],
+   "notes": "Casual tone and emojis from the original were kept."
+  }
+ ]
+}

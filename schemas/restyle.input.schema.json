@@ -1,0 +1,86 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "restyle input batch",
+ "type": "object",
+ "required": [
+  "job",
+  "batch",
+  "count",
+  "recipes"
+ ],
+ "properties": {
+  "job": {
+   "const": "restyle"
+  },
+  "batch": {
+   "type": "string"
+  },
+  "count": {
+   "type": "integer"
+  },
+  "order": {
+   "type": "string"
+  },
+  "generated": {
+   "type": "string"
+  },
+  "recipes": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "recipe_id",
+     "title",
+     "source_name",
+     "source_url",
+     "reference_url"
+    ],
+    "properties": {
+     "recipe_id": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "slug": {
+      "type": "string"
+     },
+     "title": {
+      "type": "string",
+      "minLength": 1
+     },
+     "source_name": {
+      "type": "string"
+     },
+     "source_url": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "servings": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "view_count": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "reference_url": {
+      "type": "string",
+      "pattern": "^https?://"
+     },
+     "key_ingredients": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ }
+}

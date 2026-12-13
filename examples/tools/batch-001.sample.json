@@ -1,0 +1,331 @@
+{
+ "job": "tools",
+ "batch": "batch-001",
+ "recipes": [
+  {
+   "recipe_id": 20762,
+   "tools": [
+    {
+     "slug": "mixing-bowl",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      0,
+      1
+     ]
+    },
+    {
+     "slug": "whisk",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      1
+     ]
+    },
+    {
+     "slug": "skillet",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      2
+     ]
+    },
+    {
+     "slug": "oven",
+     "role": "prep",
+     "required": false,
+     "steps": [
+      3
+     ]
+    },
+    {
+     "slug": "dinner-plate",
+     "role": "serve",
+     "required": true,
+     "steps": [
+      3
+     ]
+    }
+   ],
+   "notes": "Oven only keeps pancakes warm, so it is optional."
+  },
+  {
+   "recipe_id": 10664,
+   "tools": [
+    {
+     "slug": "mixing-bowl",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      0
+     ]
+    },
+    {
+     "slug": "blender",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      1
+     ]
+    },
+    {
+     "slug": "ladle",
+     "role": "prep",
+     "required": false,
+     "steps": [
+      2
+     ]
+    },
+    {
+     "slug": "soup-bowl",
+     "role": "serve",
+     "required": true,
+     "steps": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "recipe_id": 15313,
+   "tools": [
+    {
+     "slug": "saucepan",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      0
+     ]
+    },
+    {
+     "slug": "stand-mixer",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      4
+     ]
+    },
+    {
+     "slug": "oven",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      5,
+      9
+     ]
+    },
+    {
+     "slug": "mixing-bowl",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "slug": "whisk",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "slug": "generic-tool",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      5,
+      9
+     ],
+     "notes": "two 7-inch (18 cm) round cake pans"
+    },
+    {
+     "slug": "cooling-rack",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      10
+     ]
+    },
+    {
+     "slug": "chefs-knife",
+     "role": "prep",
+     "required": false,
+     "steps": [
+      13
+     ]
+    },
+    {
+     "slug": "microwave",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      15
+     ]
+    },
+    {
+     "slug": "cake-stand",
+     "role": "serve",
+     "required": true,
+     "steps": [
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "recipe_id": 5865,
+   "tools": [
+    {
+     "slug": "saucepan",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      0,
+      2
+     ],
+     "notes": "source says 'medium pot'"
+    },
+    {
+     "slug": "serving-bowl",
+     "role": "serve",
+     "required": true,
+     "steps": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "recipe_id": 28037,
+   "tools": [
+    {
+     "slug": "skillet",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      0,
+      1
+     ],
+     "notes": "large skillet"
+    },
+    {
+     "slug": "dinner-plate",
+     "role": "serve",
+     "required": true,
+     "steps": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "recipe_id": 24445,
+   "tools": [
+    {
+     "slug": "oven",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      0,
+      4
+     ]
+    },
+    {
+     "slug": "generic-tool",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      0,
+      4
+     ],
+     "notes": "6-cup ring (bundt) mold"
+    },
+    {
+     "slug": "mixing-bowl",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      1,
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "slug": "stand-mixer",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      2,
+      5
+     ],
+     "notes": "a hand mixer works too"
+    },
+    {
+     "slug": "cake-stand",
+     "role": "serve",
+     "required": true,
+     "steps": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "recipe_id": 7903,
+   "tools": [
+    {
+     "slug": "mixing-bowl",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "notes": "small bowl"
+    },
+    {
+     "slug": "ramekin",
+     "role": "serve",
+     "required": true,
+     "steps": [
+      9
+     ],
+     "notes": "dipping sauce"
+    }
+   ]
+  },
+  {
+   "recipe_id": 17641,
+   "tools": [
+    {
+     "slug": "blender",
+     "role": "prep",
+     "required": true,
+     "steps": [
+      0
+     ]
+    },
+    {
+     "slug": "serving-bowl",
+     "role": "serve",
+     "required": true,
+     "steps": [
+      1,
+      2
+     ]
+    }
+   ]
+  }
+ ]
+}

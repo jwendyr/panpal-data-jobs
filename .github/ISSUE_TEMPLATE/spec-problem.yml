@@ -1,0 +1,21 @@
+name: "Spec problem"
+description: "Something in a job spec, vocabulary or validator is unclear, wrong or missing"
+labels: ["spec"]
+body:
+  - type: dropdown
+    id: job
+    attributes:
+      label: Job
+      options: [tools, translate, ingredients, tagging, photos, restyle, other]
+    validations: { required: true }
+  - type: input
+    id: batch
+    attributes:
+      label: Batch and recipe_id
+      placeholder: "batch-012, recipe 12345"
+  - type: textarea
+    id: what
+    attributes:
+      label: What is unclear or wrong?
+      description: Quote the rule or validator message and say what you expected.
+    validations: { required: true }

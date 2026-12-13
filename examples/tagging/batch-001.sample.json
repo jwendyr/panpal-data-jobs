@@ -1,0 +1,538 @@
+{
+ "job": "tagging",
+ "batch": "batch-001",
+ "recipes": [
+  {
+   "recipe_id": 20762,
+   "tags": {
+    "cuisine": [
+     "american"
+    ],
+    "course": [
+     "breakfast"
+    ],
+    "diet": [
+     "vegetarian",
+     "pescatarian",
+     "no-pork",
+     "no-beef",
+     "no-seafood",
+     "halal"
+    ],
+    "allergens": [
+     "dairy",
+     "eggs",
+     "wheat"
+    ],
+    "main_protein": "none",
+    "method": [
+     "pan-fry"
+    ],
+    "difficulty": "beginner",
+    "occasion": [
+     "weeknight"
+    ],
+    "season": [
+     "any"
+    ],
+    "kid_friendly": true,
+    "budget": "budget"
+   },
+   "evidence": {
+    "diet": {
+     "vegetarian": [
+      "no restricted ingredient"
+     ],
+     "pescatarian": [
+      "no restricted ingredient"
+     ],
+     "no-pork": [
+      "no restricted ingredient"
+     ],
+     "no-beef": [
+      "no restricted ingredient"
+     ],
+     "no-seafood": [
+      "no restricted ingredient"
+     ],
+     "halal": [
+      "no restricted ingredient"
+     ]
+    },
+    "allergens": {
+     "dairy": [
+      "milk",
+      "Greek yogurt"
+     ],
+     "eggs": [
+      "large egg"
+     ],
+     "wheat": [
+      "whole wheat flour"
+     ]
+    }
+   }
+  },
+  {
+   "recipe_id": 10664,
+   "tags": {
+    "cuisine": [
+     "spanish"
+    ],
+    "course": [
+     "soup"
+    ],
+    "diet": [
+     "vegetarian",
+     "vegan",
+     "pescatarian",
+     "no-pork",
+     "no-beef",
+     "no-seafood",
+     "dairy-free"
+    ],
+    "allergens": [
+     "wheat"
+    ],
+    "main_protein": "none",
+    "method": [
+     "blend",
+     "no-cook"
+    ],
+    "difficulty": "beginner",
+    "occasion": [
+     "weeknight"
+    ],
+    "season": [
+     "summer"
+    ],
+    "kid_friendly": false,
+    "budget": "budget"
+   },
+   "evidence": {
+    "diet": {
+     "vegetarian": [
+      "no restricted ingredient"
+     ],
+     "vegan": [
+      "no restricted ingredient"
+     ],
+     "pescatarian": [
+      "no restricted ingredient"
+     ],
+     "no-pork": [
+      "no restricted ingredient"
+     ],
+     "no-beef": [
+      "no restricted ingredient"
+     ],
+     "no-seafood": [
+      "no restricted ingredient"
+     ],
+     "dairy-free": [
+      "no restricted ingredient"
+     ]
+    },
+    "allergens": {
+     "wheat": [
+      "Crusty bread"
+     ]
+    }
+   },
+   "notes": "Gluten-free is not tagged because the bread served alongside contains wheat. Halal is not tagged because sherry vinegar is wine-derived."
+  },
+  {
+   "recipe_id": 15313,
+   "tags": {
+    "cuisine": [
+     "american"
+    ],
+    "course": [
+     "dessert"
+    ],
+    "diet": [
+     "no-seafood"
+    ],
+    "allergens": [
+     "dairy",
+     "eggs",
+     "wheat"
+    ],
+    "main_protein": "none",
+    "method": [
+     "bake",
+     "assemble"
+    ],
+    "difficulty": "advanced",
+    "occasion": [
+     "halloween",
+     "party"
+    ],
+    "season": [
+     "fall"
+    ],
+    "kid_friendly": true,
+    "budget": "moderate"
+   },
+   "evidence": {
+    "diet": {
+     "no-seafood": [
+      "no restricted ingredient"
+     ]
+    },
+    "allergens": {
+     "dairy": [
+      "heavy cream",
+      "milk"
+     ],
+     "eggs": [
+      "large eggs"
+     ],
+     "wheat": [
+      "all purpose flour"
+     ]
+    }
+   },
+   "notes": "Marshmallows normally contain gelatin, so vegetarian, pescatarian, halal, no-pork and no-beef are deliberately not claimed."
+  },
+  {
+   "recipe_id": 5865,
+   "tags": {
+    "cuisine": [
+     "chinese"
+    ],
+    "course": [
+     "appetizer",
+     "snack"
+    ],
+    "diet": [
+     "vegetarian",
+     "pescatarian",
+     "no-pork",
+     "no-beef",
+     "no-seafood",
+     "dairy-free",
+     "halal",
+     "low-carb"
+    ],
+    "allergens": [
+     "eggs",
+     "soy",
+     "wheat"
+    ],
+    "main_protein": "egg",
+    "method": [
+     "boil",
+     "simmer-stew"
+    ],
+    "difficulty": "beginner",
+    "occasion": [
+     "party",
+     "meal-prep"
+    ],
+    "season": [
+     "any"
+    ],
+    "kid_friendly": true,
+    "budget": "budget"
+   },
+   "evidence": {
+    "diet": {
+     "vegetarian": [
+      "no restricted ingredient"
+     ],
+     "pescatarian": [
+      "no restricted ingredient"
+     ],
+     "no-pork": [
+      "no restricted ingredient"
+     ],
+     "no-beef": [
+      "no restricted ingredient"
+     ],
+     "no-seafood": [
+      "no restricted ingredient"
+     ],
+     "dairy-free": [
+      "no restricted ingredient"
+     ],
+     "halal": [
+      "no restricted ingredient"
+     ],
+     "low-carb": [
+      "no restricted ingredient"
+     ]
+    },
+    "allergens": {
+     "eggs": [
+      "eggs"
+     ],
+     "soy": [
+      "soy sauce"
+     ],
+     "wheat": [
+      "soy sauce"
+     ]
+    }
+   },
+   "notes": "Soy sauce normally contains wheat, so gluten-free is not tagged."
+  },
+  {
+   "recipe_id": 28037,
+   "tags": {
+    "cuisine": [
+     "caribbean"
+    ],
+    "course": [
+     "main"
+    ],
+    "diet": [
+     "no-pork",
+     "no-seafood",
+     "dairy-free",
+     "halal"
+    ],
+    "allergens": [],
+    "main_protein": "turkey",
+    "method": [
+     "saute-stir-fry",
+     "simmer-stew"
+    ],
+    "difficulty": "beginner",
+    "occasion": [
+     "weeknight"
+    ],
+    "season": [
+     "any"
+    ],
+    "kid_friendly": true,
+    "budget": "budget"
+   },
+   "evidence": {
+    "diet": {
+     "no-pork": [
+      "no restricted ingredient"
+     ],
+     "no-seafood": [
+      "no restricted ingredient"
+     ],
+     "dairy-free": [
+      "no restricted ingredient"
+     ],
+     "halal": [
+      "no restricted ingredient"
+     ]
+    },
+    "allergens": {}
+   },
+   "notes": "The ingredient line offers ground beef as a substitute, so no-beef is not claimed."
+  },
+  {
+   "recipe_id": 24445,
+   "tags": {
+    "cuisine": [
+     "american"
+    ],
+    "course": [
+     "dessert"
+    ],
+    "diet": [
+     "vegetarian",
+     "pescatarian",
+     "no-pork",
+     "no-beef",
+     "no-seafood",
+     "halal"
+    ],
+    "allergens": [
+     "dairy",
+     "eggs",
+     "wheat"
+    ],
+    "main_protein": "none",
+    "method": [
+     "bake"
+    ],
+    "difficulty": "beginner",
+    "occasion": [
+     "party"
+    ],
+    "season": [
+     "summer"
+    ],
+    "kid_friendly": true,
+    "budget": "budget"
+   },
+   "evidence": {
+    "diet": {
+     "vegetarian": [
+      "no restricted ingredient"
+     ],
+     "pescatarian": [
+      "no restricted ingredient"
+     ],
+     "no-pork": [
+      "no restricted ingredient"
+     ],
+     "no-beef": [
+      "no restricted ingredient"
+     ],
+     "no-seafood": [
+      "no restricted ingredient"
+     ],
+     "halal": [
+      "no restricted ingredient"
+     ]
+    },
+    "allergens": {
+     "dairy": [
+      "warmed milk",
+      "butter"
+     ],
+     "eggs": [
+      "large egg"
+     ],
+     "wheat": [
+      "all purpose flour"
+     ]
+    }
+   }
+  },
+  {
+   "recipe_id": 7903,
+   "tags": {
+    "cuisine": [
+     "japanese"
+    ],
+    "course": [
+     "sauce-condiment"
+    ],
+    "diet": [
+     "pescatarian",
+     "no-pork",
+     "no-beef",
+     "dairy-free",
+     "halal"
+    ],
+    "allergens": [
+     "fish",
+     "sesame",
+     "soy",
+     "wheat"
+    ],
+    "main_protein": "none",
+    "method": [
+     "assemble"
+    ],
+    "difficulty": "beginner",
+    "occasion": [
+     "weeknight"
+    ],
+    "season": [
+     "any"
+    ],
+    "kid_friendly": true,
+    "budget": "budget"
+   },
+   "evidence": {
+    "diet": {
+     "pescatarian": [
+      "no restricted ingredient"
+     ],
+     "no-pork": [
+      "no restricted ingredient"
+     ],
+     "no-beef": [
+      "no restricted ingredient"
+     ],
+     "dairy-free": [
+      "no restricted ingredient"
+     ],
+     "halal": [
+      "no restricted ingredient"
+     ]
+    },
+    "allergens": {
+     "fish": [
+      "dashi"
+     ],
+     "sesame": [
+      "sesame paste"
+     ],
+     "soy": [
+      "soy sauce"
+     ],
+     "wheat": [
+      "soy sauce"
+     ]
+    }
+   },
+   "notes": "Dashi is fish stock, so vegetarian, vegan and no-seafood are not tagged. main_protein is none because dashi is a minor flavoring."
+  },
+  {
+   "recipe_id": 17641,
+   "tags": {
+    "cuisine": [
+     "american"
+    ],
+    "course": [
+     "breakfast",
+     "snack"
+    ],
+    "diet": [
+     "vegetarian",
+     "pescatarian",
+     "no-pork",
+     "no-beef",
+     "no-seafood",
+     "halal"
+    ],
+    "allergens": [
+     "dairy"
+    ],
+    "main_protein": "dairy",
+    "method": [
+     "blend"
+    ],
+    "difficulty": "beginner",
+    "occasion": [
+     "weeknight"
+    ],
+    "season": [
+     "any"
+    ],
+    "kid_friendly": true,
+    "budget": "budget"
+   },
+   "evidence": {
+    "diet": {
+     "vegetarian": [
+      "no restricted ingredient"
+     ],
+     "pescatarian": [
+      "no restricted ingredient"
+     ],
+     "no-pork": [
+      "no restricted ingredient"
+     ],
+     "no-beef": [
+      "no restricted ingredient"
+     ],
+     "no-seafood": [
+      "no restricted ingredient"
+     ],
+     "halal": [
+      "no restricted ingredient"
+     ]
+    },
+    "allergens": {
+     "dairy": [
+      "plain yogurt",
+      "milk"
+     ]
+    }
+   },
+   "notes": "Gluten-free is not tagged because granola usually contains oats and may contain wheat."
+  }
+ ]
+}

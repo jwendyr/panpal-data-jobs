@@ -1,0 +1,204 @@
+{
+ "version": 1,
+ "generated": "2026-12-13",
+ "note": "Controlled vocabulary for the tagging job. The diet and allergens ids are exactly the ids of the PanPal Diet and Allergy filters. difficulty uses beginner/intermediate/advanced.",
+ "facets": {
+  "cuisine": {
+   "type": "array",
+   "min": 1,
+   "max": 2,
+   "values": [
+    "american",
+    "southern-us",
+    "tex-mex",
+    "mexican",
+    "italian",
+    "french",
+    "mediterranean",
+    "greek",
+    "middle-eastern",
+    "indian",
+    "chinese",
+    "japanese",
+    "korean",
+    "thai",
+    "vietnamese",
+    "indonesian",
+    "filipino",
+    "cajun-creole",
+    "caribbean",
+    "spanish",
+    "german",
+    "british",
+    "african",
+    "hawaiian",
+    "fusion",
+    "other"
+   ]
+  },
+  "course": {
+   "type": "array",
+   "min": 1,
+   "max": 3,
+   "values": [
+    "breakfast",
+    "brunch",
+    "appetizer",
+    "soup",
+    "salad",
+    "main",
+    "side",
+    "snack",
+    "dessert",
+    "bread",
+    "sauce-condiment",
+    "drink"
+   ]
+  },
+  "diet": {
+   "type": "array",
+   "min": 0,
+   "max": 11,
+   "values": [
+    "vegetarian",
+    "vegan",
+    "pescatarian",
+    "halal",
+    "no-pork",
+    "no-beef",
+    "no-seafood",
+    "gluten-free",
+    "dairy-free",
+    "low-carb",
+    "keto"
+   ],
+   "evidence_required": true,
+   "meaning": "Positive claims: include a diet id only when the recipe qualifies for it. Every included diet id needs an evidence entry listing the ingredient lines checked (use ['no restricted ingredient'] when nothing restricted appears)."
+  },
+  "allergens": {
+   "type": "array",
+   "min": 0,
+   "max": 8,
+   "values": [
+    "peanuts",
+    "dairy",
+    "eggs",
+    "wheat",
+    "shellfish",
+    "soy",
+    "fish",
+    "sesame"
+   ],
+   "evidence_required": true,
+   "meaning": "Contains: include an allergen only when an ingredient line contains it. Every included allergen needs the ingredient line(s) that contain it as evidence."
+  },
+  "main_protein": {
+   "type": "string",
+   "values": [
+    "chicken",
+    "turkey",
+    "beef",
+    "pork",
+    "lamb",
+    "fish",
+    "shellfish",
+    "egg",
+    "tofu-tempeh",
+    "legumes",
+    "dairy",
+    "nuts-seeds",
+    "none"
+   ]
+  },
+  "method": {
+   "type": "array",
+   "min": 1,
+   "max": 3,
+   "values": [
+    "bake",
+    "roast",
+    "grill",
+    "broil",
+    "saute-stir-fry",
+    "pan-fry",
+    "deep-fry",
+    "air-fry",
+    "boil",
+    "steam",
+    "simmer-stew",
+    "braise",
+    "slow-cooker",
+    "pressure-cooker",
+    "sous-vide",
+    "microwave",
+    "no-cook",
+    "blend",
+    "chill-freeze",
+    "assemble"
+   ]
+  },
+  "difficulty": {
+   "type": "string",
+   "values": [
+    "beginner",
+    "intermediate",
+    "advanced"
+   ]
+  },
+  "occasion": {
+   "type": "array",
+   "min": 0,
+   "max": 3,
+   "values": [
+    "weeknight",
+    "meal-prep",
+    "party",
+    "potluck",
+    "holiday",
+    "thanksgiving",
+    "christmas",
+    "easter",
+    "halloween",
+    "valentines",
+    "super-bowl",
+    "fourth-of-july",
+    "game-day",
+    "picnic-bbq",
+    "date-night",
+    "lunchbox",
+    "comfort-food"
+   ]
+  },
+  "season": {
+   "type": "array",
+   "min": 0,
+   "max": 2,
+   "values": [
+    "spring",
+    "summer",
+    "fall",
+    "winter",
+    "any"
+   ]
+  },
+  "kid_friendly": {
+   "type": "boolean"
+  },
+  "budget": {
+   "type": "string",
+   "values": [
+    "budget",
+    "moderate",
+    "splurge"
+   ]
+  }
+ },
+ "diet_consistency": [
+  "vegan implies vegetarian, pescatarian, dairy-free, no-pork, no-beef, no-seafood",
+  "vegetarian implies pescatarian, no-pork, no-beef, no-seafood",
+  "pescatarian implies no-pork, no-beef",
+  "keto implies low-carb",
+  "no-pork and no-beef follow from vegetarian/vegan; halal is pork-free and alcohol-free",
+  "diet must not contradict allergens: dairy-free excludes allergen dairy; vegan/vegetarian/dairy-free exclude nothing else automatically"
+ ]
+}

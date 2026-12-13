@@ -1,0 +1,128 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "translate input batch",
+ "type": "object",
+ "required": [
+  "job",
+  "batch",
+  "count",
+  "recipes"
+ ],
+ "properties": {
+  "job": {
+   "const": "translate"
+  },
+  "batch": {
+   "type": "string"
+  },
+  "count": {
+   "type": "integer"
+  },
+  "order": {
+   "type": "string"
+  },
+  "generated": {
+   "type": "string"
+  },
+  "recipes": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "recipe_id",
+     "title",
+     "source_name",
+     "source_url",
+     "origin",
+     "ingredients",
+     "steps"
+    ],
+    "properties": {
+     "recipe_id": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "slug": {
+      "type": "string"
+     },
+     "title": {
+      "type": "string",
+      "minLength": 1
+     },
+     "source_name": {
+      "type": "string"
+     },
+     "source_url": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "servings": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "view_count": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "origin": {
+      "type": "string",
+      "enum": [
+       "indonesian",
+       "english-origin-machine-translated-to-indonesian"
+      ]
+     },
+     "title_original": {
+      "type": "string"
+     },
+     "description_original": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "description_en_existing": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "ingredients": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "amount",
+        "unit",
+        "name"
+       ],
+       "properties": {
+        "amount": {
+         "type": "string"
+        },
+        "unit": {
+         "type": "string"
+        },
+        "name": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "steps": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ }
+}

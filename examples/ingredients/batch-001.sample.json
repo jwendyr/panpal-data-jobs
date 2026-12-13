@@ -1,0 +1,797 @@
+{
+ "job": "ingredients",
+ "batch": "batch-001",
+ "recipes": [
+  {
+   "recipe_id": 20762,
+   "ingredients": [
+    {
+     "index": 0,
+     "qty": 1,
+     "unit": "cup",
+     "name": "whole wheat flour",
+     "canonical": "whole-wheat-flour",
+     "grams": 123,
+     "prep": "or white whole-wheat flour; spooned and leveled"
+    },
+    {
+     "index": 1,
+     "qty": 0.5,
+     "unit": "cup",
+     "name": "old-fashioned rolled oats",
+     "canonical": "oats",
+     "grams": 43,
+     "prep": "or quick oats; not instant"
+    },
+    {
+     "index": 2,
+     "qty": 0.25,
+     "unit": "tsp",
+     "name": "salt",
+     "canonical": "salt",
+     "grams": 1.5
+    },
+    {
+     "index": 3,
+     "qty": 2,
+     "unit": "tsp",
+     "name": "baking powder",
+     "canonical": "baking-powder",
+     "grams": 9.6
+    },
+    {
+     "index": 4,
+     "qty": 1,
+     "unit": "tsp",
+     "name": "ground cinnamon",
+     "canonical": "cinnamon",
+     "grams": null
+    },
+    {
+     "index": 5,
+     "qty": 1,
+     "unit": "",
+     "name": "large egg",
+     "canonical": "egg",
+     "grams": null,
+     "prep": "or 2 egg whites"
+    },
+    {
+     "index": 6,
+     "qty": 1,
+     "unit": "cup",
+     "name": "milk",
+     "canonical": "milk",
+     "grams": 240
+    },
+    {
+     "index": 7,
+     "qty": 2,
+     "unit": "tbsp",
+     "name": "brown sugar",
+     "canonical": "brown-sugar",
+     "grams": 26.6,
+     "prep": "packed; light or dark"
+    },
+    {
+     "index": 8,
+     "qty": 0.25,
+     "unit": "cup",
+     "name": "Greek yogurt",
+     "canonical": "yogurt",
+     "grams": 63
+    },
+    {
+     "index": 9,
+     "qty": 1,
+     "unit": "tsp",
+     "name": "pure vanilla extract",
+     "canonical": "vanilla-extract",
+     "grams": null
+    },
+    {
+     "index": 10,
+     "qty": 0.5,
+     "unit": "cup",
+     "name": "add-ins chocolate chips or fruit",
+     "canonical": "chocolate-chips",
+     "grams": null,
+     "optional": true
+    }
+   ]
+  },
+  {
+   "recipe_id": 10664,
+   "ingredients": [
+    {
+     "index": 0,
+     "qty": 1,
+     "unit": "kg",
+     "name": "ripe tomatoes",
+     "canonical": "tomato",
+     "grams": 1000,
+     "prep": "about 7; cut into 8 wedges; core removed"
+    },
+    {
+     "index": 1,
+     "qty": 1,
+     "unit": "",
+     "name": "cucumber",
+     "canonical": "cucumber",
+     "grams": null,
+     "prep": "20cm/8\" long; peeled and diced into 1cm / 1/2\" cubes"
+    },
+    {
+     "index": 2,
+     "qty": 1,
+     "unit": "",
+     "name": "red bell pepper",
+     "canonical": "bell-pepper",
+     "grams": null,
+     "prep": "red capsicum; cut into 1.5 cm / 1/2 inch cubes"
+    },
+    {
+     "index": 3,
+     "qty": 2,
+     "unit": "clove",
+     "name": "garlic",
+     "canonical": "garlic",
+     "grams": null,
+     "prep": "chopped"
+    },
+    {
+     "index": 4,
+     "qty": 0.25,
+     "unit": "cup",
+     "name": "red onion",
+     "canonical": "red-onion",
+     "grams": null,
+     "prep": "finely diced (Note 1"
+    },
+    {
+     "index": 5,
+     "qty": 0.25,
+     "unit": "cup",
+     "name": "extra virgin olive oil",
+     "canonical": "olive-oil",
+     "grams": 60,
+     "prep": "+ extra for serving",
+     "optional": true
+    },
+    {
+     "index": 6,
+     "qty": 1.5,
+     "unit": "tbsp",
+     "name": "sherry vinegar",
+     "canonical": "generic-jar",
+     "grams": 22.5,
+     "prep": "or white wine or champagne vinegar"
+    },
+    {
+     "index": 7,
+     "qty": 0.75,
+     "unit": "tsp",
+     "name": "cooking/kosher salt",
+     "canonical": "salt",
+     "grams": 4.5
+    },
+    {
+     "index": 8,
+     "qty": 0.5,
+     "unit": "tsp",
+     "name": "black pepper",
+     "canonical": "black-pepper",
+     "grams": null
+    },
+    {
+     "index": 9,
+     "qty": null,
+     "unit": "",
+     "name": "crusty bread",
+     "canonical": "bread",
+     "grams": null,
+     "prep": "for serving",
+     "optional": true
+    },
+    {
+     "index": 10,
+     "qty": null,
+     "unit": "",
+     "name": "cucumber",
+     "canonical": "cucumber",
+     "grams": null,
+     "prep": "cut into small cubes; for garnish",
+     "optional": true
+    }
+   ],
+   "notes": "Source line 3 reads '2 g arlic cloves' (broken text); interpreted as 2 cloves garlic."
+  },
+  {
+   "recipe_id": 15313,
+   "ingredients": [
+    {
+     "index": 0,
+     "qty": 2,
+     "unit": "cup",
+     "name": "heavy cream",
+     "canonical": "heavy-cream",
+     "grams": 480
+    },
+    {
+     "index": 1,
+     "qty": 13,
+     "unit": "oz",
+     "name": "dark chocolate",
+     "canonical": "chocolate",
+     "grams": 368.6,
+     "prep": "chopped"
+    },
+    {
+     "index": 2,
+     "qty": 1.75,
+     "unit": "cup",
+     "name": "all-purpose flour",
+     "canonical": "all-purpose-flour",
+     "grams": 218.8
+    },
+    {
+     "index": 3,
+     "qty": 0.75,
+     "unit": "cup",
+     "name": "unsweetened cocoa powder",
+     "canonical": "cocoa-powder",
+     "grams": 63.8
+    },
+    {
+     "index": 4,
+     "qty": 1.5,
+     "unit": "tsp",
+     "name": "baking powder",
+     "canonical": "baking-powder",
+     "grams": 7.2
+    },
+    {
+     "index": 5,
+     "qty": 1.5,
+     "unit": "tsp",
+     "name": "baking soda",
+     "canonical": "baking-soda",
+     "grams": 7.2
+    },
+    {
+     "index": 6,
+     "qty": 1,
+     "unit": "tsp",
+     "name": "salt",
+     "canonical": "salt",
+     "grams": 6
+    },
+    {
+     "index": 7,
+     "qty": 2,
+     "unit": "cup",
+     "name": "granulated sugar",
+     "canonical": "sugar",
+     "grams": 400
+    },
+    {
+     "index": 8,
+     "qty": 2,
+     "unit": "",
+     "name": "large eggs",
+     "canonical": "egg",
+     "grams": null
+    },
+    {
+     "index": 9,
+     "qty": 1,
+     "unit": "cup",
+     "name": "milk",
+     "canonical": "milk",
+     "grams": 240
+    },
+    {
+     "index": 10,
+     "qty": 0.5,
+     "unit": "cup",
+     "name": "neutral oil",
+     "canonical": "vegetable-oil",
+     "grams": 120,
+     "prep": "vegetable oil"
+    },
+    {
+     "index": 11,
+     "qty": 2,
+     "unit": "tsp",
+     "name": "pure vanilla extract",
+     "canonical": "vanilla-extract",
+     "grams": null
+    },
+    {
+     "index": 12,
+     "qty": 1,
+     "unit": "cup",
+     "name": "water",
+     "canonical": "water",
+     "grams": 240,
+     "prep": "boiling"
+    },
+    {
+     "index": 13,
+     "qty": 16,
+     "unit": "",
+     "name": "chocolate pocky sticks",
+     "canonical": "generic-jar",
+     "grams": null
+    },
+    {
+     "index": 14,
+     "qty": 6,
+     "unit": "",
+     "name": "white marshmallows",
+     "canonical": "marshmallow",
+     "grams": null,
+     "prep": "large"
+    },
+    {
+     "index": 15,
+     "qty": null,
+     "unit": "",
+     "name": "Red and black fondant",
+     "canonical": "generic-jar",
+     "grams": null,
+     "prep": "for eyes"
+    },
+    {
+     "index": 16,
+     "qty": null,
+     "unit": "",
+     "name": "chocolate sprinkles",
+     "canonical": "sprinkles",
+     "grams": null,
+     "prep": "for spider hair"
+    }
+   ]
+  },
+  {
+   "recipe_id": 5865,
+   "ingredients": [
+    {
+     "index": 0,
+     "qty": 12,
+     "unit": "",
+     "name": "eggs",
+     "canonical": "egg",
+     "grams": null
+    },
+    {
+     "index": 1,
+     "qty": 4,
+     "unit": "cup",
+     "name": "water",
+     "canonical": "water",
+     "grams": 960
+    },
+    {
+     "index": 2,
+     "qty": 6,
+     "unit": "tbsp",
+     "name": "low-sodium soy sauce",
+     "canonical": "soy-sauce",
+     "grams": 90
+    },
+    {
+     "index": 3,
+     "qty": 3,
+     "unit": "tbsp",
+     "name": "Chinese pu-erh tea leaf",
+     "canonical": "tea",
+     "grams": 45
+    },
+    {
+     "index": 4,
+     "qty": 1,
+     "unit": "stick",
+     "name": "cinnamon",
+     "canonical": "cinnamon",
+     "grams": null
+    },
+    {
+     "index": 5,
+     "qty": 1,
+     "unit": "",
+     "name": "star anise",
+     "canonical": "star-anise",
+     "grams": null
+    },
+    {
+     "index": 6,
+     "qty": 6,
+     "unit": "",
+     "name": "whole cloves",
+     "canonical": "clove",
+     "grams": null,
+     "prep": "source text reads '6 clove s'"
+    },
+    {
+     "index": 7,
+     "qty": 0.5,
+     "unit": "tsp",
+     "name": "Chinese five-spice powder",
+     "canonical": "spice-blend",
+     "grams": null
+    },
+    {
+     "index": 8,
+     "qty": 1,
+     "unit": "tsp",
+     "name": "sugar",
+     "canonical": "sugar",
+     "grams": 4.2
+    }
+   ]
+  },
+  {
+   "recipe_id": 28037,
+   "ingredients": [
+    {
+     "index": 0,
+     "qty": 1.5,
+     "unit": "lb",
+     "name": "ground turkey",
+     "canonical": "turkey",
+     "grams": 680.4,
+     "prep": "90% lean; or ground beef or ground bison"
+    },
+    {
+     "index": 1,
+     "qty": 0.5,
+     "unit": "tsp",
+     "name": "kosher salt",
+     "canonical": "salt",
+     "grams": 3
+    },
+    {
+     "index": 2,
+     "qty": 1,
+     "unit": "",
+     "name": "small onion",
+     "canonical": "onion",
+     "grams": null,
+     "prep": "minced"
+    },
+    {
+     "index": 3,
+     "qty": 4,
+     "unit": "clove",
+     "name": "garlic",
+     "canonical": "garlic",
+     "grams": null,
+     "prep": "minced"
+    },
+    {
+     "index": 4,
+     "qty": 0.25,
+     "unit": "cup",
+     "name": "sofrito",
+     "canonical": "generic-jar",
+     "grams": null
+    },
+    {
+     "index": 5,
+     "qty": 1,
+     "unit": "can",
+     "name": "tomato sauce",
+     "canonical": "tomato-sauce",
+     "grams": 227,
+     "prep": "8 oz can"
+    },
+    {
+     "index": 6,
+     "qty": 0.75,
+     "unit": "cup",
+     "name": "potato",
+     "canonical": "potato",
+     "grams": 142,
+     "prep": "diced, 1/4-inch dice"
+    },
+    {
+     "index": 7,
+     "qty": 0.5,
+     "unit": "tsp",
+     "name": "ground cumin",
+     "canonical": "cumin",
+     "grams": null
+    },
+    {
+     "index": 8,
+     "qty": 0.25,
+     "unit": "tsp",
+     "name": "Sazon seasoning or ground achiote",
+     "canonical": "spice-blend",
+     "grams": null
+    },
+    {
+     "index": 9,
+     "qty": 1,
+     "unit": "cup",
+     "name": "water",
+     "canonical": "water",
+     "grams": 240
+    },
+    {
+     "index": 10,
+     "qty": 2,
+     "unit": "tbsp",
+     "name": "pitted green olives",
+     "canonical": "olives",
+     "grams": null,
+     "prep": "or alcaparrado; chopped; plus 2 tbsp brine"
+    },
+    {
+     "index": 11,
+     "qty": 0.25,
+     "unit": "cup",
+     "name": "chopped cilantro",
+     "canonical": "cilantro",
+     "grams": null
+    },
+    {
+     "index": 12,
+     "qty": 1,
+     "unit": "",
+     "name": "bay leaf",
+     "canonical": "bay-leaf",
+     "grams": null
+    }
+   ]
+  },
+  {
+   "recipe_id": 24445,
+   "ingredients": [
+    {
+     "index": 0,
+     "qty": 1.5,
+     "unit": "cup",
+     "name": "blueberries",
+     "canonical": "blueberry",
+     "grams": null,
+     "prep": "fresh; or frozen, thawed and well-drained"
+    },
+    {
+     "index": 1,
+     "qty": 2,
+     "unit": "tbsp",
+     "name": "all purpose flour",
+     "canonical": "all-purpose-flour",
+     "grams": 15.6
+    },
+    {
+     "index": 2,
+     "qty": 1,
+     "unit": "",
+     "name": "large egg",
+     "canonical": "egg",
+     "grams": null
+    },
+    {
+     "index": 3,
+     "qty": 0.5,
+     "unit": "cup",
+     "name": "granulated white sugar",
+     "canonical": "sugar",
+     "grams": 100
+    },
+    {
+     "index": 4,
+     "qty": 2,
+     "unit": "tbsp",
+     "name": "butter",
+     "canonical": "butter",
+     "grams": 28.4,
+     "prep": "softened"
+    },
+    {
+     "index": 5,
+     "qty": 1,
+     "unit": "tsp",
+     "name": "vanilla extract",
+     "canonical": "vanilla-extract",
+     "grams": null
+    },
+    {
+     "index": 6,
+     "qty": 1.5,
+     "unit": "cup",
+     "name": "all purpose flour",
+     "canonical": "all-purpose-flour",
+     "grams": 187.5
+    },
+    {
+     "index": 7,
+     "qty": 2,
+     "unit": "tsp",
+     "name": "baking powder",
+     "canonical": "baking-powder",
+     "grams": 9.6
+    },
+    {
+     "index": 8,
+     "qty": 0.25,
+     "unit": "tsp",
+     "name": "salt",
+     "canonical": "salt",
+     "grams": 1.5
+    },
+    {
+     "index": 9,
+     "qty": 1,
+     "unit": "cup",
+     "name": "milk",
+     "canonical": "milk",
+     "grams": 240,
+     "prep": "warmed"
+    },
+    {
+     "index": 10,
+     "qty": 0.5,
+     "unit": "cup",
+     "name": "butter",
+     "canonical": "butter",
+     "grams": 113.5,
+     "prep": "1 stick; at room temperature"
+    },
+    {
+     "index": 11,
+     "qty": 1,
+     "unit": "cup",
+     "name": "powdered sugar",
+     "canonical": "powdered-sugar",
+     "grams": 120,
+     "prep": "sifted"
+    },
+    {
+     "index": 12,
+     "qty": 2,
+     "unit": "tbsp",
+     "name": "lemon juice",
+     "canonical": "lemon",
+     "grams": 30,
+     "prep": "fresh"
+    },
+    {
+     "index": 13,
+     "qty": 1,
+     "unit": "cup",
+     "name": "blueberries",
+     "canonical": "blueberry",
+     "grams": null,
+     "prep": "fresh; rinsed and dried"
+    }
+   ]
+  },
+  {
+   "recipe_id": 7903,
+   "ingredients": [
+    {
+     "index": 0,
+     "qty": 3,
+     "unit": "tbsp",
+     "name": "sesame paste",
+     "canonical": "tahini",
+     "grams": null,
+     "prep": "Japanese neri goma"
+    },
+    {
+     "index": 1,
+     "qty": 4,
+     "unit": "tsp",
+     "name": "sugar",
+     "canonical": "sugar",
+     "grams": 16.7
+    },
+    {
+     "index": 2,
+     "qty": 1,
+     "unit": "tbsp",
+     "name": "soy sauce",
+     "canonical": "soy-sauce",
+     "grams": 15
+    },
+    {
+     "index": 3,
+     "qty": 4,
+     "unit": "tsp",
+     "name": "rice vinegar",
+     "canonical": "rice-vinegar",
+     "grams": 15.4,
+     "prep": "unseasoned"
+    },
+    {
+     "index": 4,
+     "qty": 2,
+     "unit": "tbsp",
+     "name": "dashi",
+     "canonical": "generic-jar",
+     "grams": null,
+     "prep": "Japanese soup stock"
+    },
+    {
+     "index": 5,
+     "qty": 0.125,
+     "unit": "tsp",
+     "name": "kosher salt",
+     "canonical": "salt",
+     "grams": 0.7,
+     "prep": "Diamond Crystal; to taste"
+    }
+   ]
+  },
+  {
+   "recipe_id": 17641,
+   "ingredients": [
+    {
+     "index": 0,
+     "qty": 0.5,
+     "unit": "cup",
+     "name": "plain yogurt",
+     "canonical": "yogurt",
+     "grams": 120,
+     "prep": "or vanilla"
+    },
+    {
+     "index": 1,
+     "qty": 2,
+     "unit": "cup",
+     "name": "mixed berries",
+     "canonical": "mixed-fruit",
+     "grams": null,
+     "prep": "frozen"
+    },
+    {
+     "index": 2,
+     "qty": 1,
+     "unit": "",
+     "name": "banana",
+     "canonical": "banana",
+     "grams": null,
+     "prep": "frozen is best"
+    },
+    {
+     "index": 3,
+     "qty": 0.75,
+     "unit": "cup",
+     "name": "milk",
+     "canonical": "milk",
+     "grams": 180
+    },
+    {
+     "index": 4,
+     "qty": 0.25,
+     "unit": "cup",
+     "name": "granola",
+     "canonical": "generic-jar",
+     "grams": null,
+     "prep": "with nuts"
+    },
+    {
+     "index": 5,
+     "qty": 1,
+     "unit": "",
+     "name": "banana",
+     "canonical": "banana",
+     "grams": null,
+     "prep": "sliced"
+    },
+    {
+     "index": 6,
+     "qty": 1,
+     "unit": "cup",
+     "name": "mixed berries",
+     "canonical": "mixed-fruit",
+     "grams": null
+    }
+   ]
+  }
+ ]
+}

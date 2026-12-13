@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the quickstart first
+    url: https://github.com/jwendyr/panpal-data-jobs#60-second-quickstart
+    about: Pick a batch from the issue list, claim it, validate, open a PR.

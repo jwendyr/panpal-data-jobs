@@ -88,15 +88,6 @@
      "name": "pure vanilla extract",
      "canonical": "vanilla-extract",
      "grams": null
-    },
-    {
-     "index": 10,
-     "qty": 0.5,
-     "unit": "cup",
-     "name": "add-ins chocolate chips or fruit",
-     "canonical": "chocolate-chips",
-     "grams": null,
-     "optional": true
     }
    ]
   },
@@ -107,7 +98,7 @@
      "index": 0,
      "qty": 1,
      "unit": "kg",
-     "name": "ripe tomatoes",
+     "name": "ripe tomatoes ($1.99)",
      "canonical": "tomato",
      "grams": 1000,
      "prep": "about 7; cut into 8 wedges; core removed"

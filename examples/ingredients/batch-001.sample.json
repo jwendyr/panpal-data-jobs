@@ -792,6 +792,183 @@
      "grams": null
     }
    ]
+  },
+  {
+   "recipe_id": 24441,
+   "ingredients": [
+    {
+     "index": 0,
+     "qty": 1,
+     "unit": "lb",
+     "name": "spaghetti",
+     "canonical": "pasta",
+     "grams": 453.6
+    },
+    {
+     "index": 1,
+     "qty": 2,
+     "unit": "lb",
+     "name": "90% lean ground beef",
+     "canonical": "ground-beef",
+     "grams": 907.2
+    },
+    {
+     "index": 2,
+     "qty": 1,
+     "unit": "",
+     "name": "large onion",
+     "canonical": "onion",
+     "grams": null,
+     "prep": "diced"
+    },
+    {
+     "index": 3,
+     "qty": 6,
+     "unit": "clove",
+     "name": "garlic",
+     "canonical": "garlic",
+     "grams": null,
+     "prep": "medium cloves; minced"
+    },
+    {
+     "index": 4,
+     "qty": 8,
+     "unit": "oz",
+     "name": "cream cheese",
+     "canonical": "cream-cheese",
+     "grams": 226.8,
+     "prep": "at room temperature"
+    },
+    {
+     "index": 5,
+     "qty": 4,
+     "unit": "cup",
+     "name": "marinara sauce",
+     "canonical": "tomato-sauce",
+     "grams": 960
+    },
+    {
+     "index": 6,
+     "qty": 0.5,
+     "unit": "cup",
+     "name": "sour cream",
+     "canonical": "sour-cream",
+     "grams": 120
+    },
+    {
+     "index": 7,
+     "qty": 2,
+     "unit": "tsp",
+     "name": "dried Italian seasoning",
+     "canonical": "italian-seasoning",
+     "grams": null
+    },
+    {
+     "index": 8,
+     "qty": 1.5,
+     "unit": "tsp",
+     "name": "granulated white sugar",
+     "canonical": "sugar",
+     "grams": 6.2
+    },
+    {
+     "index": 9,
+     "qty": 1,
+     "unit": "tsp",
+     "name": "salt",
+     "canonical": "salt",
+     "grams": 6
+    },
+    {
+     "index": 10,
+     "qty": 0.5,
+     "unit": "tsp",
+     "name": "freshly ground black pepper",
+     "canonical": "black-pepper",
+     "grams": null
+    },
+    {
+     "index": 11,
+     "qty": 2,
+     "unit": "cup",
+     "name": "shredded Mozzarella cheese",
+     "canonical": "mozzarella",
+     "grams": 226,
+     "prep": "divided"
+    },
+    {
+     "index": 12,
+     "qty": 1,
+     "unit": "cup",
+     "name": "grated Parmesan cheese",
+     "canonical": "parmesan",
+     "grams": 100,
+     "prep": "divided"
+    },
+    {
+     "index": 13,
+     "qty": 1,
+     "unit": "tbsp",
+     "name": "chopped fresh parsley",
+     "canonical": "parsley",
+     "grams": null
+    }
+   ]
+  },
+  {
+   "recipe_id": 24443,
+   "ingredients": [
+    {
+     "index": 0,
+     "qty": 3,
+     "unit": "cup",
+     "name": "powdered sugar",
+     "canonical": "powdered-sugar",
+     "grams": 360
+    },
+    {
+     "index": 1,
+     "qty": 0.667,
+     "unit": "cup",
+     "name": "Dutch Process cocoa powder",
+     "canonical": "cocoa-powder",
+     "grams": 56.7
+    },
+    {
+     "index": 2,
+     "qty": 0.25,
+     "unit": "tsp",
+     "name": "salt",
+     "canonical": "salt",
+     "grams": 1.5
+    },
+    {
+     "index": 3,
+     "qty": 2,
+     "qty_max": 4,
+     "unit": "",
+     "name": "large egg whites",
+     "canonical": "egg-white",
+     "grams": null,
+     "prep": "at room temperature"
+    },
+    {
+     "index": 4,
+     "qty": 1,
+     "unit": "tbsp",
+     "name": "vanilla extract",
+     "canonical": "vanilla-extract",
+     "grams": null
+    },
+    {
+     "index": 5,
+     "qty": 1.5,
+     "unit": "cup",
+     "name": "bittersweet chocolate chips",
+     "canonical": "chocolate-chips",
+     "grams": 255
+    }
+   ]
   }
  ]
 }

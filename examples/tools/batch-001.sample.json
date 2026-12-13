@@ -6,7 +6,7 @@
    "recipe_id": 20762,
    "tools": [
     {
-     "slug": "mixing-bowl",
+     "slug": "spork",
      "role": "prep",
      "required": true,
      "steps": [
@@ -57,7 +57,7 @@
      "role": "prep",
      "required": true,
      "steps": [
-      0
+      99
      ]
     },
     {

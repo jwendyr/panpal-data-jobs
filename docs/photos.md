@@ -57,7 +57,7 @@ Create the folder `data/jobs/photos/output/batch-NNN/` with:
 2. File name is exactly `<recipe_id>.webp`; no other files in the folder except `manifest.json`.
 3. Dimensions **exactly 1080×1920** and size ≤ **400 KB**. Crop and resize your model's output (convert snippet below).
 4. Never use a real photo from the web or from the source site, and never trace one. Everything is generated.
-5. Follow the style guide below. In the prompt, name the dish, the serving piece, the key visible ingredients and garnish, plus the style lines.
+5. Follow the style guide below. In the prompt, name the dish, the serving piece, the key visible ingredients and garnish, list the raw ingredients that surround it, and add the composition and style lines.
 6. No text/watermark/logo/people/hands in the image. The validator warns when the prompt mentions text, watermark or logo without a "no".
 7. Depict the dish faithfully: a cake with frosting only if the recipe has frosting, a curry with the vegetables it lists.
 8. Do not edit `input/`. One batch per pull request.
@@ -67,10 +67,11 @@ Create the folder `data/jobs/photos/output/batch-NNN/` with:
 - Photorealistic editorial food photography, **9:16 portrait, 1080×1920 px**.
 - Natural window light from the side, soft shadows, shallow depth of field, real texture. No studio flash look, no cartoon, no 3D-render look.
 - The dish **as served**, in a fitting serving piece from [`tools.json`](../data/reference/tools.json) (`type: "serve"`): soup-bowl for soup, cake-stand for a layer cake, dessert-plate for cookies, and so on. Record the slug in `serve_ware`.
-- Plain linen, wood or stone surface, quiet background, a few props at most (napkin, spoon, a sprig of the garnish).
 - **No text, captions, watermark or logo. No people, faces or hands. No brand names or packaging.**
-- Leave calm space at the top and bottom of the frame: the app puts chips at the top and the title at the bottom.
-- No extra food that is not in the recipe.
+- **Composition (styled food photography):** the dish sits in the **middle third** of the frame. The **top third and the bottom third are filled** with that recipe's own fresh raw ingredients, scattered naturally: herbs, chilies, lime, garlic, spices, vegetables and so on, taken from the recipe's ingredient list (and, for restyle, visible in or consistent with the reference). Add tasteful props such as linen, a wooden board, utensils and small bowls of sauces or spices.
+- **No empty background bands** at the top or bottom of the frame. The frame is filled edge to edge, and the dish stays clearly recognizable.
+- The app puts chips at the top and the title at the bottom of the image, so keep those areas free of text. They are still decorated with ingredients and props, not left empty.
+- No extra food that is not in the recipe (or, for restyle, not in the recipe or the reference).
 
 ## Generating the images
 
@@ -94,10 +95,12 @@ def to_webp(src, dst, max_kb):
 Prompt template:
 
 ```
-<Dish> served in a <serve piece>: <what it looks like, key ingredients, garnish>. <angle>.
-Leave calm empty space at the top and bottom of the frame.
-Photorealistic editorial food photograph, 9:16 vertical portrait, natural window light from the side, shallow depth of field,
-soft shadows, appetizing and fresh, visible texture. Plain linen or wooden surface, clean uncluttered background.
+<Dish> served in a <serve piece> in the center: <what it looks like, key ingredients, garnish>.
+Composition: the dish sits in the middle third of the frame. The top third and the bottom third are filled with the recipe's own
+fresh raw ingredients scattered naturally (<list them from the ingredient list: herbs, chilies, lime, garlic, spices, ...>),
+plus tasteful props such as linen, a wooden board, utensils and small bowls.
+Photorealistic high-end styled food photography, 9:16 vertical portrait, natural window light from the side, shallow depth of field,
+appetizing. Props continue to the frame edges. No empty background bands at the top or bottom.
 No text, no watermark, no logos, no people, no hands.
 ```
 
@@ -113,7 +116,7 @@ Manifest entry for the first one:
 
 ```json
 { "recipe_id": 18201, "file": "18201.webp", "model": "GPT Image 2.6 (Higgsfield gpt_image_2_6)",
-  "prompt": "Thai red curry noodle soup served in a deep white ceramic soup bowl: rice noodles in a creamy coral-orange coconut red curry broth with thin slices of white onion, fresh ginger, garlic, topped with fresh cilantro leaves, lime wedge and a drizzle of chili oil. Steam rising lightly. Three-quarter overhead angle. Leave calm empty space at the top and bottom of the frame. Photorealistic editorial food photograph, 9:16 vertical portrait, natural window light …",
+  "prompt": "Thai red curry noodle soup in a deep white ceramic soup bowl in the center: ... Composition: the dish sits in the middle third of the frame. The top third and the bottom third are filled with the recipe's own fresh raw ingredients scattered naturally ... no empty background bands at the top or bottom. No text, no watermark, no logos, no people, no hands.",
   "ai_generated": true, "serve_ware": "soup-bowl" }
 ```
 

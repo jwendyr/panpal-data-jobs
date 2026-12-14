@@ -49,7 +49,7 @@ Folder `data/jobs/restyle/output/batch-NNN/` containing `<recipe_id>.webp` (exac
 1. Same dish, same key ingredients and garnish as the reference. You may improve plating, props, angle and light; you may **not** change the recipe (no berries on pancakes that have none in the reference or recipe, no different cake).
 2. 9:16, 1080×1920, ≤ 500 KB, WebP. Same crop/resize recipe as in the [photos job](photos.md#generating-the-images).
 3. Use the reference as an image input to the model (image-to-image / "image reference"), not just as inspiration in text.
-4. Natural light, shallow depth of field, fitting serve piece (`serve_ware` from `tools.json`), safe space at top and bottom for overlays.
+4. Natural light, shallow depth of field, fitting serve piece (`serve_ware` from `tools.json`). Compose as styled food photography: dish in the middle third, the recipe's own fresh raw ingredients and tasteful props filling the top and bottom thirds (see the style guide).
 5. No text, watermark, logo, people or hands. If the reference has a watermark or text, **do not copy it**.
 6. Disclose `model` and the exact `prompt`. Mark every entry `ai_generated: true`.
 7. Every recipe of the batch is an image or a `skipped` entry with a reason (dead reference link, not a food photo, recipe unrecognizable).
@@ -60,14 +60,15 @@ Folder `data/jobs/restyle/output/batch-NNN/` containing `<recipe_id>.webp` (exac
 - Photorealistic editorial food photography, **9:16 portrait, 1080×1920 px**.
 - Natural window light from the side, soft shadows, shallow depth of field, real texture. No studio flash look, no cartoon, no 3D-render look.
 - The same dish **as in the reference**, now **as served**, in a fitting serving piece from [`tools.json`](../data/reference/tools.json) (`type: "serve"`): soup-bowl for soup, cake-stand for a layer cake, dessert-plate for cookies, and so on. Record the slug in `serve_ware`.
-- Plain linen, wood or stone surface, quiet background, a few props at most (napkin, spoon, a sprig of the garnish).
 - **No text, captions, watermark or logo. No people, faces or hands. No brand names or packaging.**
-- Leave calm space at the top and bottom of the frame: the app puts chips at the top and the title at the bottom.
-- No extra food that is not in the recipe.
+- **Composition (styled food photography):** the dish sits in the **middle third** of the frame. The **top third and the bottom third are filled** with that recipe's own fresh raw ingredients, scattered naturally: herbs, chilies, lime, garlic, spices, vegetables and so on, taken from the recipe's ingredient list (and, for restyle, visible in or consistent with the reference). Add tasteful props such as linen, a wooden board, utensils and small bowls of sauces or spices.
+- **No empty background bands** at the top or bottom of the frame. The frame is filled edge to edge, and the dish stays clearly recognizable.
+- The app puts chips at the top and the title at the bottom of the image, so keep those areas free of text. They are still decorated with ingredients and props, not left empty.
+- No extra food that is not in the recipe (or, for restyle, not in the recipe or the reference).
 
 ## Worked examples
 
-Real before/after pairs are in [`examples/restyle/batch-001.sample/`](../examples/restyle/batch-001.sample/) (`before/<id>.jpg` is the reference, `<id>.webp` the result; the manifest passes the validator).
+The before/after contact sheet is `examples/restyle/before-after.jpg`. Real before/after pairs are in [`examples/restyle/batch-001.sample/`](../examples/restyle/batch-001.sample/) (`before/<id>.jpg` is the reference, `<id>.webp` the result; the manifest passes the validator).
 
 | | Before (reference) | After |
 |---|---|---|
@@ -78,11 +79,15 @@ Real before/after pairs are in [`examples/restyle/batch-001.sample/`](../example
 Prompt pattern used (reference attached as the image reference):
 
 ```
-<Dish, with its visible key ingredients and garnish, plated on <serve piece>>.
-Recreate the dish in the reference photo as a more appetizing, higher-standard editorial food photograph in 9:16 vertical portrait.
-Keep the same dish, the same key ingredients and garnish as the reference; upgrade the plating and styling, with natural window
-light, shallow depth of field, and a fitting serve piece. Keep calm empty space at the top and bottom of the frame for text overlays.
-No text, no watermark, no logos, no people, no hands.
+<Dish, with its visible key ingredients and garnish, plated on <serve piece>, in the center of the frame, as in the reference>.
+Surrounding raw ingredients from the recipe, scattered naturally on linen and a wooden board: <list them>, filling the top and
+bottom thirds of the frame with props.
+Recreate the dish in the reference photo as a more appetizing, higher-standard styled food photograph in 9:16 vertical portrait.
+Keep the same dish, the same key ingredients and garnish as the reference, so the dish is clearly recognizable; upgrade the plating
+and styling, with natural window light and shallow depth of field.
+Composition: the dish sits in the middle third of the frame. The top third and the bottom third are filled with the recipe's own
+fresh raw ingredients scattered naturally, plus tasteful props such as linen, a wooden board, utensils and small bowls.
+No empty background bands at the top or bottom of the frame. No text, no watermark, no logos, no people, no hands.
 ```
 
 ## Common mistakes / FAQ

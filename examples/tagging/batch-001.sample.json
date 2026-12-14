@@ -533,6 +533,130 @@
     }
    },
    "notes": "Gluten-free is not tagged because granola usually contains oats and may contain wheat."
+  },
+  {
+   "recipe_id": 24441,
+   "tags": {
+    "cuisine": [
+     "american",
+     "italian"
+    ],
+    "course": [
+     "main"
+    ],
+    "diet": [
+     "no-pork",
+     "no-seafood",
+     "halal"
+    ],
+    "allergens": [
+     "dairy",
+     "wheat"
+    ],
+    "main_protein": "beef",
+    "method": [
+     "bake",
+     "boil",
+     "saute-stir-fry"
+    ],
+    "difficulty": "intermediate",
+    "occasion": [
+     "weeknight",
+     "comfort-food"
+    ],
+    "season": [
+     "fall",
+     "winter"
+    ],
+    "kid_friendly": true,
+    "budget": "moderate"
+   },
+   "evidence": {
+    "diet": {
+     "no-pork": [
+      "no restricted ingredient"
+     ],
+     "no-seafood": [
+      "no restricted ingredient"
+     ],
+     "halal": [
+      "no restricted ingredient"
+     ]
+    },
+    "allergens": {
+     "dairy": [
+      "cream cheese",
+      "sour cream",
+      "Mozzarella cheese"
+     ],
+     "wheat": [
+      "spaghetti"
+     ]
+    }
+   }
+  },
+  {
+   "recipe_id": 24443,
+   "tags": {
+    "cuisine": [
+     "american"
+    ],
+    "course": [
+     "dessert"
+    ],
+    "diet": [
+     "vegetarian",
+     "pescatarian",
+     "no-pork",
+     "no-beef",
+     "no-seafood",
+     "gluten-free"
+    ],
+    "allergens": [
+     "eggs"
+    ],
+    "main_protein": "none",
+    "method": [
+     "bake"
+    ],
+    "difficulty": "beginner",
+    "occasion": [
+     "party"
+    ],
+    "season": [
+     "any"
+    ],
+    "kid_friendly": true,
+    "budget": "budget"
+   },
+   "evidence": {
+    "diet": {
+     "vegetarian": [
+      "no restricted ingredient"
+     ],
+     "pescatarian": [
+      "no restricted ingredient"
+     ],
+     "no-pork": [
+      "no restricted ingredient"
+     ],
+     "no-beef": [
+      "no restricted ingredient"
+     ],
+     "no-seafood": [
+      "no restricted ingredient"
+     ],
+     "gluten-free": [
+      "no restricted ingredient"
+     ]
+    },
+    "allergens": {
+     "eggs": [
+      "egg whites"
+     ]
+    }
+   },
+   "notes": "Dairy-free and halal are not tagged: chocolate chips may contain milk and vanilla extract contains alcohol."
   }
  ]
 }

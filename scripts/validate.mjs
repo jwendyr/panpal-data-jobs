@@ -122,7 +122,7 @@ function checkTranslate() {
     if (r.steps_en.length !== src.steps.length) err(at + ": steps_en has " + r.steps_en.length + " steps, input has " + src.steps.length + " (do not merge or split steps)");
     if (src.description_original || src.description_en_existing) { if (!r.description_en.trim()) err(at + ": description_en is empty but the input has a description"); }
     if (/&#?\w+;/.test(r.title_en + " " + r.description_en + r.steps_en.join(" ") + r.ingredients_en.map((x) => x.name).join(" "))) err(at + ": HTML entity left in the text (decode &amp; &#039; and similar)");
-    if (ID_WORDS.test(r.title_en)) warn(at + ": title_en may still be Indonesian: " + r.title_en);
+    if (ID_WORDS.test(r.title_en.replace(/\([^)]*\)/g, " "))) warn(at + ": title_en may still be Indonesian: " + r.title_en);
     r.ingredients_en.forEach((g, i) => { if (ID_WORDS.test(g.name + " " + g.unit)) warn(at + ": ingredients_en[" + i + "] may still be Indonesian: " + g.name); });
     r.steps_en.forEach((s, i) => { if ((s.match(ID_WORDS) || []).length >= 2 && /\b(dan|yang|untuk|dengan|hingga|lalu)\b/i.test(s)) warn(at + ": steps_en[" + i + "] may still be Indonesian"); });
     r.steps_en.forEach((s, i) => { const a = (src.steps[i] || "").length; if (a > 80 && s.length < a * 0.3) warn(at + ": steps_en[" + i + "] is much shorter than the source step"); });
